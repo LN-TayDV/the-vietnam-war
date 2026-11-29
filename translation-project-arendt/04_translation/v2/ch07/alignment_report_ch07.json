@@ -1,0 +1,1897 @@
+{
+  "chapter": 7,
+  "en_paragraphs": 175,
+  "vi_paragraphs": 58,
+  "matched_11": 29,
+  "matched_12": 2,
+  "matched_21": 25,
+  "gaps_en": 94,
+  "extra_vi": 0,
+  "alignment": [
+    [
+      "match_21",
+      0,
+      1,
+      0
+    ],
+    [
+      "match_11",
+      2,
+      1
+    ],
+    [
+      "match_11",
+      3,
+      2
+    ],
+    [
+      "match_11",
+      4,
+      3
+    ],
+    [
+      "match_21",
+      5,
+      6,
+      4
+    ],
+    [
+      "match_11",
+      7,
+      5
+    ],
+    [
+      "match_21",
+      8,
+      9,
+      6
+    ],
+    [
+      "match_11",
+      10,
+      7
+    ],
+    [
+      "match_11",
+      11,
+      8
+    ],
+    [
+      "match_21",
+      12,
+      13,
+      9
+    ],
+    [
+      "match_11",
+      14,
+      10
+    ],
+    [
+      "match_11",
+      15,
+      11
+    ],
+    [
+      "match_21",
+      16,
+      17,
+      12
+    ],
+    [
+      "match_21",
+      18,
+      19,
+      13
+    ],
+    [
+      "match_21",
+      20,
+      21,
+      14
+    ],
+    [
+      "match_11",
+      22,
+      15
+    ],
+    [
+      "match_11",
+      23,
+      16
+    ],
+    [
+      "match_12",
+      24,
+      17,
+      18
+    ],
+    [
+      "match_21",
+      25,
+      26,
+      19
+    ],
+    [
+      "match_11",
+      27,
+      20
+    ],
+    [
+      "match_11",
+      28,
+      21
+    ],
+    [
+      "match_11",
+      29,
+      22
+    ],
+    [
+      "match_11",
+      30,
+      23
+    ],
+    [
+      "match_11",
+      31,
+      24
+    ],
+    [
+      "match_11",
+      32,
+      25
+    ],
+    [
+      "match_11",
+      33,
+      26
+    ],
+    [
+      "match_21",
+      34,
+      35,
+      27
+    ],
+    [
+      "match_21",
+      36,
+      37,
+      28
+    ],
+    [
+      "match_11",
+      38,
+      29
+    ],
+    [
+      "match_11",
+      39,
+      30
+    ],
+    [
+      "match_11",
+      40,
+      31
+    ],
+    [
+      "match_11",
+      41,
+      32
+    ],
+    [
+      "match_21",
+      42,
+      43,
+      33
+    ],
+    [
+      "match_21",
+      44,
+      45,
+      34
+    ],
+    [
+      "match_21",
+      46,
+      47,
+      35
+    ],
+    [
+      "match_11",
+      48,
+      36
+    ],
+    [
+      "match_11",
+      49,
+      37
+    ],
+    [
+      "match_21",
+      50,
+      51,
+      38
+    ],
+    [
+      "match_11",
+      52,
+      39
+    ],
+    [
+      "match_11",
+      53,
+      40
+    ],
+    [
+      "match_21",
+      54,
+      55,
+      41
+    ],
+    [
+      "match_11",
+      56,
+      42
+    ],
+    [
+      "match_11",
+      57,
+      43
+    ],
+    [
+      "match_21",
+      58,
+      59,
+      44
+    ],
+    [
+      "gap_en",
+      60
+    ],
+    [
+      "match_21",
+      61,
+      62,
+      45
+    ],
+    [
+      "match_11",
+      63,
+      46
+    ],
+    [
+      "match_12",
+      64,
+      47,
+      48
+    ],
+    [
+      "gap_en",
+      65
+    ],
+    [
+      "match_21",
+      66,
+      67,
+      49
+    ],
+    [
+      "match_21",
+      68,
+      69,
+      50
+    ],
+    [
+      "match_11",
+      70,
+      51
+    ],
+    [
+      "match_21",
+      71,
+      72,
+      52
+    ],
+    [
+      "gap_en",
+      73
+    ],
+    [
+      "match_21",
+      74,
+      75,
+      53
+    ],
+    [
+      "match_21",
+      76,
+      77,
+      54
+    ],
+    [
+      "match_21",
+      78,
+      79,
+      55
+    ],
+    [
+      "match_21",
+      80,
+      81,
+      56
+    ],
+    [
+      "match_21",
+      82,
+      83,
+      57
+    ],
+    [
+      "gap_en",
+      84
+    ],
+    [
+      "gap_en",
+      85
+    ],
+    [
+      "gap_en",
+      86
+    ],
+    [
+      "gap_en",
+      87
+    ],
+    [
+      "gap_en",
+      88
+    ],
+    [
+      "gap_en",
+      89
+    ],
+    [
+      "gap_en",
+      90
+    ],
+    [
+      "gap_en",
+      91
+    ],
+    [
+      "gap_en",
+      92
+    ],
+    [
+      "gap_en",
+      93
+    ],
+    [
+      "gap_en",
+      94
+    ],
+    [
+      "gap_en",
+      95
+    ],
+    [
+      "gap_en",
+      96
+    ],
+    [
+      "gap_en",
+      97
+    ],
+    [
+      "gap_en",
+      98
+    ],
+    [
+      "gap_en",
+      99
+    ],
+    [
+      "gap_en",
+      100
+    ],
+    [
+      "gap_en",
+      101
+    ],
+    [
+      "gap_en",
+      102
+    ],
+    [
+      "gap_en",
+      103
+    ],
+    [
+      "gap_en",
+      104
+    ],
+    [
+      "gap_en",
+      105
+    ],
+    [
+      "gap_en",
+      106
+    ],
+    [
+      "gap_en",
+      107
+    ],
+    [
+      "gap_en",
+      108
+    ],
+    [
+      "gap_en",
+      109
+    ],
+    [
+      "gap_en",
+      110
+    ],
+    [
+      "gap_en",
+      111
+    ],
+    [
+      "gap_en",
+      112
+    ],
+    [
+      "gap_en",
+      113
+    ],
+    [
+      "gap_en",
+      114
+    ],
+    [
+      "gap_en",
+      115
+    ],
+    [
+      "gap_en",
+      116
+    ],
+    [
+      "gap_en",
+      117
+    ],
+    [
+      "gap_en",
+      118
+    ],
+    [
+      "gap_en",
+      119
+    ],
+    [
+      "gap_en",
+      120
+    ],
+    [
+      "gap_en",
+      121
+    ],
+    [
+      "gap_en",
+      122
+    ],
+    [
+      "gap_en",
+      123
+    ],
+    [
+      "gap_en",
+      124
+    ],
+    [
+      "gap_en",
+      125
+    ],
+    [
+      "gap_en",
+      126
+    ],
+    [
+      "gap_en",
+      127
+    ],
+    [
+      "gap_en",
+      128
+    ],
+    [
+      "gap_en",
+      129
+    ],
+    [
+      "gap_en",
+      130
+    ],
+    [
+      "gap_en",
+      131
+    ],
+    [
+      "gap_en",
+      132
+    ],
+    [
+      "gap_en",
+      133
+    ],
+    [
+      "gap_en",
+      134
+    ],
+    [
+      "gap_en",
+      135
+    ],
+    [
+      "gap_en",
+      136
+    ],
+    [
+      "gap_en",
+      137
+    ],
+    [
+      "gap_en",
+      138
+    ],
+    [
+      "gap_en",
+      139
+    ],
+    [
+      "gap_en",
+      140
+    ],
+    [
+      "gap_en",
+      141
+    ],
+    [
+      "gap_en",
+      142
+    ],
+    [
+      "gap_en",
+      143
+    ],
+    [
+      "gap_en",
+      144
+    ],
+    [
+      "gap_en",
+      145
+    ],
+    [
+      "gap_en",
+      146
+    ],
+    [
+      "gap_en",
+      147
+    ],
+    [
+      "gap_en",
+      148
+    ],
+    [
+      "gap_en",
+      149
+    ],
+    [
+      "gap_en",
+      150
+    ],
+    [
+      "gap_en",
+      151
+    ],
+    [
+      "gap_en",
+      152
+    ],
+    [
+      "gap_en",
+      153
+    ],
+    [
+      "gap_en",
+      154
+    ],
+    [
+      "gap_en",
+      155
+    ],
+    [
+      "gap_en",
+      156
+    ],
+    [
+      "gap_en",
+      157
+    ],
+    [
+      "gap_en",
+      158
+    ],
+    [
+      "gap_en",
+      159
+    ],
+    [
+      "gap_en",
+      160
+    ],
+    [
+      "gap_en",
+      161
+    ],
+    [
+      "gap_en",
+      162
+    ],
+    [
+      "gap_en",
+      163
+    ],
+    [
+      "gap_en",
+      164
+    ],
+    [
+      "gap_en",
+      165
+    ],
+    [
+      "gap_en",
+      166
+    ],
+    [
+      "gap_en",
+      167
+    ],
+    [
+      "gap_en",
+      168
+    ],
+    [
+      "gap_en",
+      169
+    ],
+    [
+      "gap_en",
+      170
+    ],
+    [
+      "gap_en",
+      171
+    ],
+    [
+      "gap_en",
+      172
+    ],
+    [
+      "gap_en",
+      173
+    ],
+    [
+      "gap_en",
+      174
+    ]
+  ],
+  "details": [
+    {
+      "en_id": "V1-CH-P001+V1-CH-P002",
+      "en_page": "205-205",
+      "vi_id": "V1C07-P001",
+      "vi_page": 1,
+      "type": "2:1",
+      "vi_text": "(Burke) mà không làm thay đổi bầu không khí chánh trị của cả một thời đại."
+    },
+    {
+      "en_id": "V1-CH-P003",
+      "en_page": 205,
+      "vi_id": "V1C07-P002",
+      "vi_page": 2,
+      "type": "1:1",
+      "vi_text": "Cả hai khám phá ấy thật ra đều được thực hiện trên Lục địa Đen. Chủng tộc là lời giải thích khẩn cấp về những con người mà không một người Âu châu hay người văn minh nào có thể hiểu được, và nhân tính của họ đã làm những kẻ di dân sợ hãi và nhục nhã đến mức họ không còn muốn thuộc về cùng một loài người nữa. Chủng tộc là câu trả lời của bọn ³Boers trước cái quái dị áp đảo của châu Phi — cả một lục địa bị dân man rợ chiếm cứ và chiếm cứ quá đông — một lời giải thích về sự điên loạn đã nắm lấy và soi sáng chúng như \"một tia chớp giữa trời quang: 'Hãy tiêu diệt hết lũ súc vật.'\"⁴ Câu trả lời ấy đã dẫn đến những cuộc thảm sát khủng khiếp nhất trong lịch sử gần đây, cuộc tiêu diệt các bộ lạc Hottentot của bọn Boers, cuộc giết chóc tàn bạo của Carl Peters ở Đông Phi thuộc Đức, sự tàn sát dân chúng Congo hiền hòa — từ 20 đến 40 triệu giảm còn 8 triệu người; và rốt cuộc, có lẽ tệ hại hơn hết, nó dẫn đến việc đưa nhỡng phương tiện \"bình định\" ấy vào chánh sách ngoại quốc thông thường, đáng kính trọng một cách đắc thắng. Trước đó, có nguyên thủ của một quốc gia văn minh nào từng thốt ra lời khích lệ của Wilhelm II gửi một đoàn viễn chinh Đức đang chiến đấu chống cuộc nổi dậy của Nghĩa Hòa Đoàn năm 1900: \"Cũng như người Huns nghìn năm trước, dưới quyền lãnh đạo của Attila, đã giành được một danh tiếng nhờ đó họ vẫn còn sống trong lịch sử, thì tên Đức cũng có thể trở nên nổi tiếng ở Trung Hoa đến mức không một người Trung Hoa nào còn dám nhìn một người Đức với con mắt khinh thường nữa.\"⁵"
+    },
+    {
+      "en_id": "V1-CH-P004",
+      "en_page": 206,
+      "vi_id": "V1C07-P003",
+      "vi_page": 3,
+      "type": "1:1",
+      "vi_text": "Trong khi chủng tộc, dù là một hệ tư tưởng nội sinh ở Âu châu hay một lời giải thích khẩn cấp cho những kinh nghiệm tan vỡ, đã luôn luôn thu hút những phần tử tệ hại nhất của văn minh Tây phương, thì quan liêu lại được khám phá bởi và trước hết đã thu hút những tầng lớp ưu tú nhất, và đôi khi thậm chí sáng suốt nhất, của giới trí thức Âu châu. Viên quan cai trị bằng báo cáo và sắc lệnh trong một sự bí mật còn hơn bất cứ bạo chúa phương Đông nào đã lớn lên từ một truyền thống kỷ luật quân đội giữa những con người tàn nhẫn và vô luật pháp; trong một thời gian dài ông đã sống bằng những lý tưởng thiếu niên ngay thẳng, tha thiết của một hiệp sĩ thời hiện đại trong bộ áo giáp sáng ngời, được phái đi để bảo vệ những dân người bất lực và nguyên thủy. Và ông đã chu toàn nhiệm vụ ấy, tốt hay xấu, chừng nào ông còn di chuyển trong một thế giới do \"tam vị nhất thể — chiến tranh, thương mại và cướp biển\" (Goethe) chi phối, chứ không phải trong một ván cờ phức tạp của những ⁶chính sách đầu tư xa rộng đòi hỏi sự thống trị một dân tộc, không phải như trước kia vì kho báu của chính nó, mà vì của cải của một quốc gia khác. Quan liêu là tổ chức của ván cờ lớn về bành trướng, trong đó mọi vùng đất được coi là bàn đạp cho những dính líu xa hơn và mọi dân tộc là công cụ cho những cuộc chinh phục xa hơn."
+    },
+    {
+      "en_id": "V1-CH-P005",
+      "en_page": 206,
+      "vi_id": "V1C07-P004",
+      "vi_page": 4,
+      "type": "1:1",
+      "vi_text": "Mặc dù rốt cuộc chủ nghĩa phân biệt chủng tộc và quan liêu đã chứng tỏ có liên hệ với nhau theo nhiều cách, chúng đã được khám phá và phát triển một cách độc lập. Không một ai, dù theo cách nầy hay cách khác, đã dính líu vào việc hoàn thiện chúng lại có thể nhận ra trọn vẹn tầm mức tiềm năng của sự tích lũy quyền lực và sự hủy diệt mà chỉ riêng sự kết hợp nầy mới mang lại. Lord Cromer, người ở Ai Cập đã biến từ một viên công sứ Anh tầm thường thành một quan liêu đế quốc, hẳn không bao giờ mơ tưởng đến việc kết hợp hành chánh với thảm sát (\"những cuộc thảm sát hành chánh\" như Carthill nói thẳng ra bốn mươi năm sau), hơn là những kẻ cuồng tín chủng tộc ở Nam Phi đã nghĩ đến việc tổ chức thảm sát nhằm mục đích thiết lập một cộng đồng chánh trị có giới hạn, hợp lý (như bọn Nazi đã làm trong các trại tiêu diệt)."
+    },
+    {
+      "en_id": "V1-CH-P006+V1-CH-P007",
+      "en_page": "206-207",
+      "vi_id": "V1C07-P005",
+      "vi_page": 5,
+      "type": "2:1",
+      "vi_text": "I: Thế Giới Bóng Ma của Lục Địa Đen CHO ĐẾN CUỐI thế kỷ trước, các công cuộc thực dân của những dân tộc Âu châu đi biển đã sản sinh hai hình thức thành tựu nổi bật: trong những vùng lãnh thổ mới khám phá và dân cư thưa thớt, việc thiết lập những khu định cư mới tiếp nhận các định chế pháp lý và chánh trị của mẫu quốc; và trong những quốc gia đã biết rõ nhưng xa lạ nằm giữa các dân tộc ngoại quốc, việc thiết lập những trạm hàng hải và thương mại mà chức năng duy nhất là thuận tiện cho sự trao đổi không bao giờ thực sự yên bình của những kho báu thế giới. Sự thực dân hóa diễn ra ở Mỹ và Úc, hai lục địa mà không có một nền văn hóa và một lịch sử riêng, đã rơi vào tay người Âu châu. Các trạm thương mại là đặc trưng của Á châu, nơi trong nhiều thế kỷ người Âu châu đã không tỏ ra có tham vọng cai trị lâu dài hay ý định chinh phục, tiêu diệt dân bản xứ, và định cư vĩnh viễn. Cả hai hình thức doanh nghiệp hải ngoại ấy đã tiến triển trong một quá trình dài lâu, ổn định trải dài gần bốn thế kỷ, trong đó các khu định cư dần dần giành được độc lập, và quyền sở hữu các trạm thương mại chuyển dịch giữa các quốc gia tùy theo sự yếu hay mạnh tương đối của chúng ở Âu châu."
+    },
+    {
+      "en_id": "V1-CH-P008",
+      "en_page": 207,
+      "vi_id": "V1C07-P006",
+      "vi_page": 6,
+      "type": "1:1",
+      "vi_text": "Lục địa duy nhất mà Âu châu chưa chạm tới trong suốt lịch sử thực dân của mình là Lục địa Đen châu Phi. Các bờ biển phía bắc của nó, với dân cư là các dân tộc và bộ lạc Ả Rập, đã được biết rõ và đã thuộc về vùng ảnh hưởng Âu châu theo cách nầy hay cách khác từ thời cổ đại. Quá đông dân để thu hút người định cư, và quá nghèo để bị bóc lột, những vùng nầy đã chịu đủ mọi thứ cai trị ngoại quốc và sự bỏ bê vô chánh phủ, nhưng kỳ lạ thay, chưa bao giờ — sau khi Đế quốc Ai Cập suy tàn và Carthage bị hủy diệt — đạt được độc lập thực sự và tổ chức chánh trị đáng tin cậy. Các quốc gia Âu châu đã hết lần nầy đến lần khác, quả thật, cố vươn quá Địa Trung Hải để áp đặt ách cai trị của họ lên các xứ Ả Rập và đạo Kitô của họ lên các dân tộc Hồi giáo, nhưng họ chưa bao giờ tìm cách đối xử với các lãnh thổ Bắc Phi như những thuộc địa hải ngoại. Trái lại, họ thường khao khát sáp nhập chúng vào mẫu quốc tương ứng. Truyền thống lâu đời nầy, vẫn còn được Ý và Pháp noi theo trong thời gian gần đây, đã bị phá vỡ vào những năm tám mươi khi nước Anh tiến vào Ai Cập để bảo vệ kênh đào Suez mà không có ý định chinh phục hay sáp nhập. Điểm chính yếu không phải là Ai Cập đã bị đối xử bất công, mà là nước Anh (một quốc gia không nằm trên bờ Địa Trung Hải) không thể nào có thể quan tâm đến Ai Cập tự nó, mà chỉ cần đến nó bởi vì có kho báu ở Ấn Độ."
+    },
+    {
+      "en_id": "V1-CH-P009+V1-CH-P010",
+      "en_page": "207-207",
+      "vi_id": "V1C07-P007",
+      "vi_page": 7,
+      "type": "2:1",
+      "vi_text": "Trong khi chủ nghĩa đế quốc biến Ai Cập từ một quốc gia thỉnh thoảng bị thèm muốn vì chính nó thành một trạm quân sự cho Ấn Độ và một bàn đạp cho bành trướng xa hơn, thì điều ngược lại chính xác đã xảy ra với Nam Phi. Kể từ thế kỷ mười bảy, tầm quan trọng của Mũi Hảo Vọng đã tùy thuộc vào Ấn Độ, trung tâm của của cải thực dân; bất cứ quốc gia nào thiết lập trạm thương mại ở đó đều cần một trạm hàng hải ở Mũi, rồi bị bỏ rơi khi việc buôn bán ở Ấn Độ bị thanh lý. Vào cuối thế kỷ mười tám, Công ty Đông Ấn Anh đã đánh bại Bồ Đào Nha, Hòa Lan và Pháp và giành được độc quyền thương mại ở Ấn Độ; việc chiếm đóng Nam Phi tiếp theo như một lẽ đương nhiên. Nếu chủ nghĩa đế quốc đã chỉ đơn thuần tiếp tục những xu hướng cũ của thương mại thực dân (vốn thường bị nhầm lẫn với chủ nghĩa đế quốc), thì nước Anh đã thanh lý vị thế của mình ở Nam Phi cùng với việc mở kênh đào Suez năm 1869. Mặc dù ngày nay Nam Phi thuộc về"
+    },
+    {
+      "en_id": "V1-CH-P011",
+      "en_page": 208,
+      "vi_id": "V1C07-P008",
+      "vi_page": 8,
+      "type": "1:1",
+      "vi_text": "Khối Thịnh vượng Chung, nó luôn luôn khác với các lãnh địa khác; sự phì nhiêu và dân cư thưa thớt, những điều kiện tiên quyết chính cho việc định cư dứt khoát, đều thiếu vắng, và một nỗ lực đồng thời nhằm định cư 5.000 người Anh thất nghiệp vào đầu thế kỷ mười chín đã chứng tỏ là một thất bại. Không chỉ những dòng di dân từ quần đảo Anh nhất quán tránh né Nam Phi suốt thế kỷ mười chín, mà Nam Phi còn là lãnh địa duy nhất mà từ đó một dòng di dân đều đặn đã trở về Anh trong thời gian gần đây. Nam Phi, cái đã trở thành \"vườn ươm của Chủ nghĩa Đế quốc\""
+    },
+    {
+      "en_id": "V1-CH-P012",
+      "en_page": 208,
+      "vi_id": "V1C07-P009",
+      "vi_page": 9,
+      "type": "1:1",
+      "vi_text": "(Dance), chưa bao giờ được những người bảo vệ cực đoan nhất của \"Sự thống trị Saxon\" của Anh tuyên bố chủ quyền, và nó cũng không hiện diện trong những viễn ảnh của những kẻ mơ mộng lãng mạn nhất về một Đế quốc Á châu. Điều nầy tự nó cho thấy ảnh hưởng thực sự nhỏ bé đến dường nào của công cuộc thực dân tiền đế quốc và việc định cư hải ngoại đối với sự phát triển của chính chủ nghĩa đế quốc. Nếu thuộc địa Mũi đã vẫn nằm trong khuôn khổ các chính sách tiền đế quốc, thì nó đã bị bỏ rơi đúng vào lúc mà nó thực sự trở nên tối quan trọng."
+    },
+    {
+      "en_id": "V1-CH-P013+V1-CH-P014",
+      "en_page": "208-209",
+      "vi_id": "V1C07-P010",
+      "vi_page": 10,
+      "type": "2:1",
+      "vi_text": "Mặc dù những khám phá về các mỏ vàng và các mỏ kim cương vào những năm bảy mươi và tám mươi hẳn đã có ít hệ quả tự chúng, nếu chúng đã không tình cờ đóng vai trò như một tác nhân xúc tác cho các lực lượng đế quốc, thì vẫn còn đáng ghi nhận rằng tuyên bố của những kẻ đế quốc về việc đã tìm ra một giải pháp vĩnh viễn cho vấn đề dư thừa lại ban đầu được thúc đẩy bởi một cuộc đổ xô giành lấy nguyên liệu thô dư thừa nhất trên trái đất. Vàng hầu như không có chỗ trong sản xuất của con người và không quan trọng gì so với sắt, than, dầu và cao su; đúng hơn, nó là biểu tượng cổ xưa nhất của sự giàu có đơn thuần. Trong sự vô dụng của nó trong sản xuất công nghiệp, nó mang một sự tương tự mỉa mai với số tiền dư thừa đã tài trợ cho việc đào vàng và với những con người dư thừa đã làm việc đào ấy. Đối với sự giả vờ của những kẻ đế quốc về việc đã khám phá ra một vị cứu tinh vĩnh viễn cho một xã hội suy đồi và một tổ chức chánh trị lỗi thời, nó thêm vào sự giả vờ riêng của nó về một sự ổn định và độc lập rõ ràng vĩnh viễn đối với mọi yếu tố mang tính chức năng. Điều đáng kể là một xã hội sắp sửa từ bỏ mọi giá trị tuyệt đối truyền thống lại bắt đầu đi tìm một giá trị tuyệt đối trong thế giới kinh tế, nơi mà thật ra, một thứ như vậy không và không thể tồn tại, bởi vì mọi thứ đều mang tính chức năng theo định nghĩa. Ảo tưởng về một giá trị tuyệt đối nầy đã khiến việc sản xuất vàng từ thời cổ đại trở thành công việc của những kẻ phiêu lưu, những con bạc, những tên tội phạm, của những phần tử bên ngoài vòng pháp luật của xã hội bình thường, lành mạnh. Khúc quanh mới trong cơn sốt vàng Nam Phi là ở chỗ những kẻ săn may nầy không hẳn ở bên ngoài xã hội văn minh, mà trái lại, rất rõ ràng là một sản phẩm phụ của xã hội ấy, một cặn bã không thể tránh khỏi của hệ thống tư bản và thậm chí còn hơn thế nữa."
+    },
+    {
+      "en_id": "V1-CH-P015",
+      "en_page": 209,
+      "vi_id": "V1C07-P011",
+      "vi_page": 11,
+      "type": "1:1",
+      "vi_text": "Những con người dư thừa, \"những kẻ Bohemian của bốn lục địa\" đã đổ xô xuống Mũi, vẫn còn nhiều điểm chung với những kẻ phiêu lưu cũ. Họ cũng cảm thấy \"Hãy đưa tôi đến đâu đó ở phía đông Suez, nơi cái tốt nhất cũng như cái tệ nhất, / Nơi chẳng có Mười Điều Răn, và một người có thể khơi lên cơn khát.\" Sự khác biệt không phải ở đạo đức hay vô đạo đức của họ, mà đúng hơn là ở chỗ quyết định gia nhập đám đông nầy \"của mọi quốc gia và mọi màu da\" không còn tùy thuộc vào họ nữa; rằng họ đã không bước ra khỏi xã hội mà đã bị nó nhổ ra; rằng họ không phải là những kẻ vượt quá các giới hạn được phép của văn minh mà đơn giản là những nạn nhân không còn công dụng hay chức năng. Sự lựa chọn duy nhất của họ đã là một sự lựa chọn tiêu cực, một quyết định chống lại các phong trào công nhân, trong đó những phần tử ưu tú nhất của những con người dư thừa hay của những kẻ bị đe dọa trở nên dư thừa đã thiết lập một thứ xã hội đối nghịch mà qua đó con người có thể tìm đường trở về một thế giới con người của tình bằng hữu và mục đích. Họ chẳng là gì do chính họ tạo ra, họ như những biểu tượng sống động về điều đã xảy đến với họ, những trừu tượng sống động và những nhân chứng về sự phi lý của các định chế con người. Họ không phải là những cá nhân như những kẻ phiêu lưu cũ, họ là những cái bóng của các biến cố mà họ chẳng dính líu gì."
+    },
+    {
+      "en_id": "V1-CH-P016",
+      "en_page": 209,
+      "vi_id": "V1C07-P012",
+      "vi_page": 12,
+      "type": "1:1",
+      "vi_text": "Như ông Kurtz trong \"Heart of Darkness\" của Conrad, họ \"rỗng tuếch tận lõi,\" \"liều lĩnh mà không gan dạ, tham lam mà không táo bạo và tàn nhẫn mà không can đảm.\" Họ chẳng tin vào điều gì và \"có thể (tự) rèn mình tin vào bất cứ điều gì — bất cứ điều gì.\" Bị trục xuất khỏi một thế giới với những giá trị xã hội được chấp nhận, họ đã bị ném trả về chính mình và vẫn chẳng có gì để nương tựa ngoại trừ, đây đó, một thoáng tài năng khiến họ trở nên nguy hiểm như Kurtz nếu họ được phép trở về quê hương. Bởi vì tài năng duy nhất có thể đâm chồi trong những tâm hồn rỗng tuếch của họ là năng khiếu mê hoặc, cái khiến một người trở thành \"một thủ lĩnh xuất chúng của một đảng cực đoan.\" Những kẻ có tài hơn là những hiện thân đi lại của sự oán hận như Carl Peters người Đức (có lẽ là nguyên mẫu của Kurtz), kẻ đã công khai thừa nhận rằng ông \"đã chán ngán việc bị đếm vào hàng những kẻ cùng đinh và muốn thuộc về một chủng tộc thượng đẳng.\" Nhưng có tài hay không, tất cả bọn họ đều \"sẵn sàng cho bất cứ điều gì từ trò tung xúc xắc đến hành vi giết người có chủ ý\" và đối với họ, đồng loại của họ \"chẳng hơn gì con ruồi kia.\" Vì vậy họ đã mang theo, hoặc học nhanh chóng, bộ quy tắc ứng xử thích hợp với loại sát nhân sắp tới mà tội lỗi duy nhất không thể tha thứ là đánh mất bình tĩnh."
+    },
+    {
+      "en_id": "V1-CH-P017+V1-CH-P018",
+      "en_page": "209-209",
+      "vi_id": "V1C07-P013",
+      "vi_page": 13,
+      "type": "2:1",
+      "vi_text": "Chắc chắn, có những quý ông thực sự trong bọn họ, như ông Jones trong \"Victory\" của Conrad, kẻ vì buồn chán mà sẵn lòng trả bất cứ giá nào để cư ngụ trong \"thế giới của hiểm nguy và phiêu lưu,\" hay như ông Heyst, kẻ đã say mèm trong sự khinh bỉ mọi thứ con người cho đến khi ông trôi dạt \"như một chiếc lá lìa cành . . . mà chẳng bao giờ bám víu vào bất cứ điều gì.\" Họ bị thu hút không cưỡng lại được bởi một thế giới nơi mọi thứ đều là một trò đùa, một thế giới có thể dạy họ \"Trò Đùa Tuyệt Vời\" vốn là \"sự làm chủ nỗi tuyệt vọng.\" Quý ông hoàn hảo và kẻ vô lại hoàn hảo đã biết rõ nhau trong \"rừng rậm hoang dã không luật pháp,\" và họ thấy mình \"xứng đôi trong sự khác biệt to lớn của họ, những tâm hồn đồng nhất trong những lớp ngụy trang khác nhau.\" Chúng ta đã thấy hành vi của giới thượng lưu trong Vụ Dreyfus và đã xem Disraeli khám phá mối quan hệ xã hội giữa thói hư tật xấu và tội phạm; ở đây, một lần nữa, chúng ta có về cơ bản cùng một câu chuyện về giới thượng lưu đem lòng yêu chính thế giới ngầm của nó, và về kẻ tội phạm cảm thấy được nâng cao khi nhờ sự lạnh lùng văn minh, sự tránh né \"nỗ lực không cần thiết,\" và những phong cách lịch sự, hắn được phép tạo ra một bầu không khí đồi bại, tinh tế quanh những tội ác của mình. Sự tinh tế nầy, chính cái tương phản giữa sự tàn bạo của tội ác và phong cách thực hiện nó, trở thành cây cầu của sự thấu hiểu sâu sắc giữa chính hắn và quý ông hoàn hảo. Nhưng rốt cuộc, cái điều đã mất hàng thập niên để đạt được ở Âu châu, vì hiệu ứng trì hoãn của các giá trị đạo đức xã hội, đã bùng nổ với sự đột ngột của một cuộc đoản mạch trong thế giới bóng ma của cuộc phiêu lưu thực dân."
+    },
+    {
+      "en_id": "V1-CH-P019+V1-CH-P020",
+      "en_page": "209-210",
+      "vi_id": "V1C07-P014",
+      "vi_page": 14,
+      "type": "2:1",
+      "vi_text": "Ngoài mọi ràng buộc xã hội và đạo đức giả, trên nền của đời sống bản xứ, quý ông và kẻ tội phạm cảm thấy không chỉ sự gần gũi của những con người cùng chia sẻ một màu da, mà còn cả cú va chạm của một thế giới với những khả thể vô hạn cho các tội ác thực hiện trong tinh thần của trò chơi, cho sự kết hợp của kinh hoàng và tiếng cười, tức là cho sự hiện thực hóa trọn vẹn hiện hữu bóng ma của chính họ. Đời sống bản xứ đã cho những biến cố ma quái nầy một sự bảo đảm vẻ như chống lại mọi hậu quả, bởi vì dù sao nó cũng trông giống như đối với những con người nầy một \"trò chơi của những cái bóng đơn thuần. Một trò chơi của những cái bóng, chủng tộc thống trị có thể bước qua mà không bị ảnh hưởng và phớt lờ trong cuộc theo đuổi những mục tiêu và nhu cầu không thể hiểu được của nó.\""
+    },
+    {
+      "en_id": "V1-CH-P021+V1-CH-P022",
+      "en_page": "210-210",
+      "vi_id": "V1C07-P015",
+      "vi_page": 15,
+      "type": "2:1",
+      "vi_text": "Thế giới của những kẻ man rợ bản xứ là một bối cảnh hoàn hảo cho những con người đã thoát khỏi thực tại của văn minh. Dưới một mặt trời không khoan nhượng, được bao quanh bởi một thiên nhiên hoàn toàn thù địch, họ đối diện với những con người mà, sống không có tương lai của một mục đích và quá khứ của một thành tựu, thì không thể hiểu được như những bệnh nhân của một nhà thương điên. \"Người nguyên thủy đang nguyền rủa chúng ta, cầu nguyện với chúng ta, chào mừng chúng ta — ai mà nói được? Chúng ta bị cắt đứt khỏi sự lĩnh hội môi trường xung quanh; chúng ta lướt qua như những bóng ma, ngạc nhiên và âm thầm kinh hãi, như những người tỉnh táo hẳn phải thế, trước một sự bùng phát cuồng nhiệt trong một nhà thương điên. Chúng ta không thể hiểu được bởi vì chúng ta ở quá xa và không thể nhớ, bởi vì chúng ta đang du hành trong đêm của những thời nguyên thủy, của những thời đại đã qua đi để lại một dấu vết — và không một ký ức. Trái đất có vẻ không thuộc về thế gian, . . . và những con người . . . Không, họ không phải vô nhân tính. Nầy, anh biết đấy, đó là điều tệ hại nhất — cái mối nghi ngờ về việc họ không phải vô nhân tính. Nó đến chậm rãi với một người. Chúng gào thét và nhảy nhót, và quay cuồng, và làm những cái mặt gớm ghiếc; nhưng cái làm anh rùng mình chính là ý nghĩ về nhân tính của họ — giống như của anh — ý nghĩ về mối quan hệ họ hàng xa xôi của anh với cái thứ náo động hoang dã và cuồng nhiệt nầy\" (\"Heart of Darkness\")."
+    },
+    {
+      "en_id": "V1-CH-P023",
+      "en_page": 211,
+      "vi_id": "V1C07-P016",
+      "vi_page": 16,
+      "type": "1:1",
+      "vi_text": "Điều kỳ lạ là, nói về mặt lịch sử, sự tồn tại của \"những người nguyên thủy\" đã có quá ít ảnh hưởng đến con người Tây phương trước cuộc giành giật châu Phi. Tuy nhiên, đó là một điều đã được ghi nhận rằng chẳng có gì nhiều đã xảy ra chừng nào các bộ lạc man rợ, bị áp đảo về số lượng bởi những người định cư Âu châu, đã bị tiêu diệt, chừng nào những chuyến tàu chở nô lệ da đen được nhập vào thế giới đã được định đoạt của Hợp chủng⁷ quốc Hoa Kỳ, hoặc thậm chí chừng nào chỉ có những cá nhân đã trôi dạt vào nội địa của Lục địa Đen, nơi những kẻ man rợ đủ đông để cấu thành một thế giới của riêng họ, một thế giới của sự điên rồ, mà kẻ phiêu lưu Âu châu đã thêm vào sự điên rồ của cuộc săn ngà voi. Nhiều kẻ phiêu lưu trong số nầy đã phát điên trong sự im lặng hoang vắng của một lục địa đông đúc, nơi sự hiện diện của con người chỉ nhấn mạnh sự cô độc tuyệt đối, và nơi một thiên nhiên hoang sơ, áp đảo, thù địch mà chưa ai từng phí công biến thành cảnh quan con người dường như chờ đợi trong sự kiên nhẫn cao cả \"sự qua đi của cuộc xâm lăng huyễn hoặc\" của con người. Nhưng sự điên loạn của họ đã vẫn là một vấn đề của kinh nghiệm cá nhân và không có hậu quả."
+    },
+    {
+      "en_id": "V1-CH-P024",
+      "en_page": 211,
+      "vi_id": "V1C07-P017",
+      "vi_page": 17,
+      "type": "1:1",
+      "vi_text": "Điều nầy đã thay đổi với những con người đến trong cuộc giành giật châu Phi. Những kẻ nầy không còn là những cá nhân cô độc nữa; \"toàn bộ Âu châu đã góp phần tạo ra (họ).\" Họ tập trung vào phần phía nam của lục địa, nơi họ gặp bọn Boers, một nhóm⁸ tách ra của người Hà Lan đã gần như bị Âu châu lãng quên, nhưng bây giờ lại đóng vai như một sự dẫn nhập tự nhiên vào thử thách của môi trường mới. Phản ứng của những con người dư thừa phần lớn được quyết định bởi phản ứng của nhóm Âu châu duy nhất từng, dù trong sự cô lập hoàn toàn, phải sống trong một thế giới của những kẻ man rợ da đen."
+    },
+    {
+      "en_id": "V1-CH-P025",
+      "en_page": 211,
+      "vi_id": "V1C07-P018+V1C07-P019",
+      "vi_page": "18-19",
+      "type": "1:2",
+      "vi_text": "Bọn Boers là hậu duệ của những người định cư Hà Lan mà vào giữa thế kỷ mười bảy được đóng quân ở Mũi để cung cấp rau tươi và thịt cho các con tàu trên hành trình đến Ấn Độ. Một nhóm nhỏ người Huguenot Pháp là tất cả những gì theo họ trong suốt thế kỷ kế tiếp, đến mức chỉ với sự giúp đỡ của một tỷ lệ sinh cao thì mảnh tách ra nhỏ bé của người Hà Lan mới lớn thành một dân tộc nhỏ. Hoàn toàn cô lập khỏi dòng chảy của lịch sử Âu châu, họ đã khởi hành trên một con đường mà \"ít có quốc gia nào đã dẫm lên trước họ, và hầu như không một quốc gia nào dẫm lên mà thành công.\"⁹ ¹⁰Hai yếu tố vật chất chính trong sự phát triển của dân tộc Boer là đất đai cực kỳ xấu chỉ có thể dùng cho việc chăn nuôi gia súc rộng lớn, và dân số da đen rất đông được tổ chức thành các bộ lạc và sống như những thợ săn du mục. Đất xấu khiến việc định cư tập trung trở nên bất khả và ngăn cản những người nông dân định cư Hà Lan noi theo tổ chức làng mạc của quê hương họ. Những gia đình đông con, bị cô lập với nhau bởi những khoảng hoang dã rộng lớn, đã bị buộc vào một thứ tổ chức thị tộc và chỉ có mối đe dọa luôn hiện diện của một kẻ thù chung, các bộ lạc da đen vốn đông hơn nhiều so với những người định cư da trắng, mới ngăn cản các thị tộc nầy khỏi chiến tranh tích cực chống lại nhau.\n\nLord Selbourne năm 1907: \"Người da trắng ở Nam Phi đã cam kết vào một con đường mà ít có quốc gia nào đã dẫm lên trước họ, và hầu như không một quốc gia nào dẫm lên mà thành công.\" Xem Kiewiet, op. cit., chương 6. Xem đặc biệt chương iii của Kiewiet, op. cit."
+    },
+    {
+      "en_id": "V1-CH-P026+V1-CH-P027",
+      "en_page": "212-212",
+      "vi_id": "V1C07-P020",
+      "vi_page": 20,
+      "type": "2:1",
+      "vi_text": "Lời giải cho bài toán kép về sự thiếu phì nhiêu và sự dư thừa dân bản xứ là chế độ nô lệ.\""
+    },
+    {
+      "en_id": "V1-CH-P028",
+      "en_page": 212,
+      "vi_id": "V1C07-P021",
+      "vi_page": 21,
+      "type": "1:1",
+      "vi_text": "Tuy nhiên, chế độ nô lệ là một từ rất không thỏa đáng để mô tả điều thực sự đã xảy ra. Trước hết, chế độ nô lệ, dù đã thuần hóa một phần dân man rợ, nhưng chưa bao giờ nắm được tất cả bọn họ, đến mức bọn Boers không bao giờ có thể quên nỗi kinh hoàng đầu tiên của chúng trước một loài người mà niềm tự hào con người và ý thức về phẩm giá con người không cho phép chúng chấp nhận như đồng loại. Nỗi kinh hoàng nầy trước một cái gì đó giống như mình mà trong mọi hoàn cảnh lại không nên giống mình đã vẫn là nền tảng của chế độ nô lệ và trở thành cơ sở cho một xã hội chủng tộc."
+    },
+    {
+      "en_id": "V1-CH-P029",
+      "en_page": 212,
+      "vi_id": "V1C07-P022",
+      "vi_page": 22,
+      "type": "1:1",
+      "vi_text": "Nhân loại ghi nhớ lịch sử của các dân tộc nhưng chỉ có kiến thức truyền thuyết về các bộ lạc nguyên thủy. Từ \"chủng tộc\" chỉ có một ý nghĩa chính xác khi nào và ở đâu các dân tộc đối diện với những bộ lạc mà họ không có ghi chép lịch sử nào và những bộ lạc nầy không biết bất cứ lịch sử nào của riêng chúng. Dù những bộ lạc nầy có đại diện cho \"người nguyên thủy,\" những mẫu vật còn sót lại tình cờ của những hình thức đầu tiên của đời sống con người trên trái đất, hay là những kẻ sống sót \"hậu lịch sử\""
+    },
+    {
+      "en_id": "V1-CH-P030",
+      "en_page": 212,
+      "vi_id": "V1C07-P023",
+      "vi_page": 23,
+      "type": "1:1",
+      "vi_text": "của một thảm họa không ai biết đã kết thúc một nền văn minh mà chúng ta không biết. Chúng chắc chắn xuất hiện đúng hơn như những kẻ sống sót của một đại thảm họa mà có lẽ đã tiếp theo bởi những thảm họa nhỏ hơn cho đến khi sự đơn điệu thảm khốc dường như là một điều kiện tự nhiên của đời sống con người. Dù sao đi nữa, các chủng tộc theo nghĩa nầy chỉ được tìm thấy ở những vùng mà thiên nhiên đặc biệt thù địch. Cái làm chúng khác với những con người khác không phải là màu da của chúng mà là sự kiện rằng chúng hành xử như một phần của thiên nhiên, rằng chúng đối xử với thiên nhiên như ông chủ không thể tranh cãi của chúng, rằng chúng đã không tạo ra một thế giới con người, một thực tại con người, và do đó thiên nhiên đã vẫn, trong tất cả sự uy nghi của nó, là thực tại áp đảo duy nhất — so với đó chúng xuất hiện như những bóng ma, không thực và ma quái. Chúng, có thể nói, là những con người \"tự nhiên\" thiếu vắng đặc tính con người đặc thù, thực tại con người đặc thù, đến mức khi những người Âu châu tàn sát chúng thì dường như họ đã không nhận thức rằng mình đã phạm tội giết người."
+    },
+    {
+      "en_id": "V1-CH-P031",
+      "en_page": 212,
+      "vi_id": "V1C07-P024",
+      "vi_page": 24,
+      "type": "1:1",
+      "vi_text": "Hơn nữa, cuộc thảm sát vô nghĩa các bộ lạc bản xứ trên Lục địa Đen hoàn toàn phù hợp với truyền thống của chính các bộ lạc ấy. Việc tiêu diệt các bộ lạc thù địch đã là quy tắc trong mọi cuộc chiến tranh bản xứ ở châu Phi, và nó đã không bị bãi bỏ khi một thủ lĩnh da đen tình cờ thống nhất vài bộ lạc dưới quyền lãnh đạo của mình. Vua Tchaka, người vào đầu thế kỷ mười chín đã thống nhất các bộ lạc Zulu trong một tổ chức kỷ luật và hiếu chiến phi thường, đã không thiết lập một dân tộc hay một quốc gia Zulu. Ông chỉ thành công trong việc tiêu diệt hơn một triệu thành viên của các bộ lạc yếu hơn. Bởi vì ¹¹kỷ luật và tổ chức quân sự tự chúng không thể thiết lập một thân thể chánh trị, sự hủy diệt vẫn là một đoạn bất ngờ không được ghi chép trong một quá trình không thực, không thể hiểu được mà con người không thể chấp nhận và do đó không được lịch sử con người ghi nhớ."
+    },
+    {
+      "en_id": "V1-CH-P032",
+      "en_page": 213,
+      "vi_id": "V1C07-P025",
+      "vi_page": 25,
+      "type": "1:1",
+      "vi_text": "không thể thiết lập một thân thể chánh trị, sự hủy diệt vẫn là một đoạn bất ngờ không được ghi chép trong một quá trình không thực, không thể hiểu được mà con người không thể chấp nhận và do đó không được lịch sử con người ghi nhớ."
+    },
+    {
+      "en_id": "V1-CH-P033",
+      "en_page": 213,
+      "vi_id": "V1C07-P026",
+      "vi_page": 26,
+      "type": "1:1",
+      "vi_text": "Chế độ nô lệ trong trường hợp bọn Boers là một hình thức thích nghi của một dân tộc Âu châu với một chủng tộc da đen, và chỉ giống bề ngoài với những trường hợp lịch sử khi nó là kết quả của chinh phục hay buôn nô lệ. Không một thân thể chánh trị nào, không một tổ chức cộng đồng nào giữ bọn Boers gắn kết với nhau, không một lãnh thổ nào được định cư dứt khoát, và những nô lệ da đen không phục vụ bất cứ nền văn minh da trắng nào. Bọn Boers đã đánh mất cả mối quan hệ nông dân của chúng với đất đai lẫn tình cảm văn minh về tình bằng hữu con người. \"Mỗi người chạy trốn sự chuyên chế từ làn khói của người lân cận\" là quy tắc của xứ nầy, và mỗi gia đình Boer lặp lại trong sự cô lập hoàn toàn cái khuôn mẫu chung của kinh nghiệm Boer giữa những kẻ man rợ da đen và cai trị chúng trong sự vô luật pháp tuyệt đối, không bị kiềm chế bởi \"những người láng giềng tử tế sẵn sàng chào mừng anh hay xông vào anh, bước nhẹ nhàng giữa tên đồ tể và viên cảnh sát, trong nỗi kinh hoàng thiêng liêng của tai tiếng và giá treo cổ và nhà thương điên\" (Conrad). Cai trị các bộ lạc và sống ký sinh từ lao động của chúng, chúng đã đến chiếm một vị thế rất giống với vị thế của các thủ lĩnh bộ lạc bản xứ mà chúng đã tiêu diệt. Dân bản xứ, dù sao đi nữa, đã nhìn nhận chúng như một hình thức lãnh đạo bộ lạc cao hơn, một thứ thần linh tự nhiên mà người ta phải phục tùng; đến mức vai trò thần thánh của bọn Boers đã bị áp đặt bởi những nô lệ da đen của chúng nhiều như đã được chúng tự do đảm nhận. Đương nhiên là đối với những vị thần da trắng nầy của nô lệ da đen, mỗi luật lệ chỉ có nghĩa là sự tước đoạt tự do, và chánh phủ chỉ là sự hạn chế tính võ đoán hoang dã của thị tộc. Trong dân bản xứ, bọn Boers đã khám phá ra \"nguyên liệu\" thô duy nhất mà ¹²châu Phi cung cấp dồi dào và chúng đã sử dụng họ không phải để sản xuất của cải mà chỉ cho những nhu yếu căn bản của hiện hữu con người."
+    },
+    {
+      "en_id": "V1-CH-P034",
+      "en_page": 213,
+      "vi_id": "V1C07-P027",
+      "vi_page": 27,
+      "type": "1:1",
+      "vi_text": "Những nô lệ da đen ở Nam Phi nhanh chóng trở thành phần dân cư duy nhất thực sự làm việc. Lao dịch của họ mang tất cả những bất lợi đã biết của lao động nô lệ, như thiếu sáng kiến, lười biếng, bỏ bê công cụ, và sự kém hiệu quả chung. Công việc của họ do đó hầu như chỉ đủ để giữ cho các ông chủ sống và chưa bao giờ đạt đến sự dồi dào tương đối vốn nuôi dưỡng văn minh. Chính sự phụ thuộc tuyệt đối nầy vào công việc của người khác và sự khinh bỉ hoàn toàn đối với lao động và năng suất dưới mọi hình thức đã biến người Hà Lan thành người Boer và ban cho quan niệm chủng tộc của nó một ý nghĩa kinh tế rõ rệt.¹³"
+    },
+    {
+      "en_id": "V1-CH-P035+V1-CH-P036",
+      "en_page": "213-213",
+      "vi_id": "V1C07-P028",
+      "vi_page": 28,
+      "type": "2:1",
+      "vi_text": "\"¹⁴Lịch sử thực sự của việc thực dân hóa Nam Phi mô tả sự lớn lên, không phải của một khu định cư của người Âu châu, mà của một xã hội hoàn toàn mới và độc đáo của các chủng tộc và màu da và trình độ văn hóa khác nhau, được tạo hình bởi những xung đột của di truyền chủng tộc và những đối lập của các nhóm xã hội bất bình đẳng\" (¹⁵Kiewiet, op. cit., p. 19)."
+    },
+    {
+      "en_id": "V1-CH-P037+V1-CH-P038",
+      "en_page": "213-214",
+      "vi_id": "V1C07-P029",
+      "vi_page": 29,
+      "type": "2:1",
+      "vi_text": "Bọn Boers là nhóm Âu châu đầu tiên trở nên hoàn toàn xa lạ với niềm tự hào mà con người Tây phương cảm thấy khi sống trong một thế giới do chính mình tạo ra và chế tác nên. Chúng đối xử với dân bản xứ như nguyên liệu thô và sống trên họ như người ta sống trên trái cây của những cây hoang dã. Lười biếng và không năng suất, chúng bằng lòng sinh tồn ở về cơ bản cùng một mức độ như các bộ lạc da đen đã sinh tồn trong hàng nghìn năm. Nỗi kinh hoàng to lớn đã nắm lấy những người Âu châu trong lần đối đầu đầu tiên với đời sống bản xứ đã bị kích thích chính bởi cái thoáng vô nhân tính nầy giữa những con ¹⁶người rõ ràng là một phần của thiên nhiên như muông thú hoang dã. Bọn Boers sống trên nô lệ của chúng đúng cái cách mà dân bản xứ đã sống trên một thiên nhiên chưa chuẩn bị và không thay đổi. Khi bọn Boers, trong nỗi sợ hãi và khốn khổ của chúng, quyết định sử dụng những kẻ man rợ nầy như thể chúng chỉ là một dạng sự sống động vật khác, chúng đã khởi hành vào một quá trình chỉ có thể kết thúc bằng sự suy đồi của chính chúng thành một chủng tộc da trắng sống bên cạnh và cùng với các chủng tộc da đen mà rốt cuộc chúng sẽ chỉ khác biệt về màu da. Những người da trắng nghèo ở Nam Phi, những người năm 1923 đã cấu thành 10 phần trăm tổng dân số da trắng và có mức sống không khác nhiều so với các bộ lạc Bantu, ngày nay là một thí dụ cảnh báo về khả thể nầy."
+    },
+    {
+      "en_id": "V1-CH-P039",
+      "en_page": 214,
+      "vi_id": "V1C07-P030",
+      "vi_page": 30,
+      "type": "1:1",
+      "vi_text": "Sự nghèo khó của họ hầu như hoàn toàn là hệ quả của sự khinh bỉ lao động và sự thích nghi của họ với lối sống của các bộ lạc da đen. Giống như những người da đen, họ đã bỏ đất đai nếu việc canh tác nguyên thủy nhất không còn mang lại cái ít ỏi cần thiết hoặc nếu họ đã tiêu diệt các loài thú của vùng ấy. Cùng với những nô lệ cũ của mình, họ đến các trung tâm vàng và kim cương, bỏ mặc các nông trại của họ bất cứ khi nào những công nhân da đen rời đi."
+    },
+    {
+      "en_id": "V1-CH-P040",
+      "en_page": 214,
+      "vi_id": "V1C07-P031",
+      "vi_page": 31,
+      "type": "1:1",
+      "vi_text": "Nhưng trái với dân bản xứ, những người được thuê ngay lập tức như lao động phổ thông giá rẻ, họ đã đòi hỏi và được ban cho lòng bố thí như quyền của một làn da trắng, đã đánh mất mọi ý thức rằng bình thường con người không kiếm sống bằng màu da của mình. Ý thức chủng tộc của họ ngày nay thật dữ dội không chỉ bởi vì họ không còn gì để mất ngoài tư cách thành viên trong cộng đồng da trắng, mà còn bởi vì khái niệm chủng tộc dường như định nghĩa điều kiện của chính họ thỏa đáng hơn nhiều so với điều kiện của những nô lệ cũ của họ, những kẻ đang trên đường trở thành công nhân, một phần bình thường của nền văn minh con người. Chủ nghĩa phân biệt chủng tộc như một phương tiện cai trị đã được sử dụng trong xã hội nầy của người da trắng và da đen trước khi chủ nghĩa đế quốc khai thác nó như một ý niệm chánh trị chủ yếu. Cơ sở của nó, và cái cớ của nó, vẫn là kinh nghiệm tự thân, một kinh nghiệm kinh hoàng về một cái gì đó xa lạ vượt quá trí tưởng tượng hay sự lĩnh hội; thật cám dỗ biết bao khi đơn giản tuyên bố rằng những kẻ nầy không phải là con người. Tuy nhiên, vì bất chấp mọi giải thích hệ tư tưởng, những người da đen vẫn ngoan cố khăng khăng giữ lấy những đặc điểm con người của họ, nên những \"người da trắng\" không thể không xét lại nhân tính của chính mình và quyết định rằng bản thân họ còn hơn cả con người và rõ ràng được Thượng Đế chọn để làm thần của những người da đen. Kết luận nầy là logic và không thể tránh khỏi nếu người ta muốn phủ nhận triệt để mọi mối dây chung với những kẻ man rợ; trong thực tế nó có nghĩa rằng lần đầu tiên Kitô giáo không thể đóng vai như một sự kiềm chế quyết định đối với những sự đồi bại nguy hiểm của ý thức bản thân con người, một điềm báo trước về sự bất lực thiết yếu của nó trong các xã hội chủng tộc khác gần đây hơn. Bọn Boers đơn giản đã phủ nhận giáo lý Kitô về nguồn gốc chung của con người và đã thay đổi những đoạn trong Cựu Ước chưa vượt quá giới hạn của tôn giáo quốc gia Israel cũ thành một sự mê tín mà thậm chí không thể gọi là dị giáo. Giống như người Do Thái, chúng tin chắc vào bản thân chúng như dân tộc được chọn, với sự khác biệt thiết yếu là chúng được chọn không phải vì sự cứu rỗi thần thánh của nhân loại, mà vì sự thống trị lười biếng trên một loài khác bị kết án vào một sự lao dịch lười biếng không kém. Đó là ý muốn của Thượng Đế trên trái đất như Giáo hội Cải cách Hà Lan đã tuyên bố và vẫn tuyên bố cho đến ngày nay trong sự tương phản gay gắt và thù địch với các ¹⁷nhà truyền giáo của tất cả các giáo phái Kitô khác."
+    },
+    {
+      "en_id": "V1-CH-P041",
+      "en_page": 214,
+      "vi_id": "V1C07-P032",
+      "vi_page": 32,
+      "type": "1:1",
+      "vi_text": "Điều nầy tương ứng với số lượng tới 160.000 cá nhân (Kiewiet, op. cit., p. 181). James (op. cit., p. 43) ước tính số người da trắng nghèo năm 1943 là 500.000, tương ứng với khoảng 20 phần trăm dân số da trắng."
+    },
+    {
+      "en_id": "V1-CH-P042",
+      "en_page": 214,
+      "vi_id": "V1C07-P033",
+      "vi_page": 33,
+      "type": "1:1",
+      "vi_text": "\"Dân Afrikander da trắng nghèo, sống ở cùng mức sinh tồn như người Bantu, chủ yếu là kết quả của sự bất lực hay sự từ chối ngoan cố của bọn Boers trong việc học khoa học nông nghiệp. Giống như người Bantu, người Boer thích lang thang từ vùng nầy sang vùng khác, cày xới đất cho đến khi nó không còn phì nhiêu, bắn các thú hoang cho đến khi chúng không còn tồn tại\" (ibid.)."
+    },
+    {
+      "en_id": "V1-CH-P043+V1-CH-P044",
+      "en_page": "214-215",
+      "vi_id": "V1C07-P034",
+      "vi_page": 34,
+      "type": "2:1",
+      "vi_text": "Chủng tộc của họ là tước hiệu về sự thượng đẳng của họ trên dân bản xứ, và việc làm lao động chân tay xung đột với phẩm giá mà chủng tộc của họ ban cho họ. . . . Sự ghê tởm nầy đã suy đồi, ở những kẻ bị hủy hoại đạo đức nhất, thành một đòi hỏi về lòng bố thí như một quyền (Kiewiet, op. cit., p. 216)."
+    },
+    {
+      "en_id": "V1-CH-P045+V1-CH-P046",
+      "en_page": "215-215",
+      "vi_id": "V1C07-P035",
+      "vi_page": 35,
+      "type": "2:1",
+      "vi_text": "Nhưng chủ nghĩa phân biệt chủng tộc, khác với các thứ khác, có một thoáng chân thực và, có thể nói, một sự ngây thơ. Sự thiếu vắng hoàn toàn văn chương và các thành tựu trí thức khác là nhân chứng tốt nhất cho nhận định nầy. Nó là và vẫn là một phản ứng tuyệt vọng trước những điều kiện sống tuyệt vọng, một phản ứng không thành lời và không hệ quả chừng nào nó bị bỏ mặc. Mọi thứ chỉ bắt đầu xảy ra với sự đến của người Anh, những kẻ tỏ ra ít quan tâm đến thuộc địa mới nhất của họ mà năm 1849 vẫn còn được gọi là một trạm quân sự (trái với một thuộc địa hay một đồn điền). Nhưng chỉ riêng sự hiện diện của họ — tức là thái độ tương phản của họ đối với dân bản xứ mà họ không coi là một loài động vật khác, những nỗ lực về sau (sau 1834) của họ nhằm bãi bỏ chế độ nô lệ, và trên hết là nỗ lực của họ áp đặt những ranh giới cố định lên tài sản đất đai — đã khiêu khích xã hội Boer trì trệ thành những phản ứng dữ dội. Đặc trưng của bọn Boers là những phản ứng nầy đã noi theo cùng một khuôn mẫu lặp lại suốt thế kỷ mười chín: những người nông dân Boer trốn thoát luật pháp Anh bằng những cuộc di cư vào nội địa hoang dã của xứ sở, từ bỏ không tiếc nuối nhà cửa và nông trại của họ. Thà chấp nhận những giới hạn trên tài sản của mình, họ đã rời bỏ chúng hoàn toàn. Điều nầy không có nghĩa là bọn Boers không cảm thấy như ở nhà bất cứ nơi nào chúng tình cờ có mặt; chúng cảm thấy và vẫn cảm thấy như ở nhà ở châu Phi hơn bất cứ những kẻ di dân về sau nào, nhưng ở châu Phi chứ không phải ở bất cứ lãnh thổ giới hạn cụ thể nào. Những cuộc di cư huyễn hoặc của chúng, vốn ném bộ máy hành chính Anh vào sự kinh hãi, đã cho thấy rõ ràng rằng chúng đã biến mình thành một bộ lạc và đã đánh mất tình cảm của người Âu châu về một lãnh thổ, một mảnh đất của riêng mình. Chúng hành xử đúng như các bộ lạc da đen cũng đã lang thang khắp Lục địa Đen trong nhiều thế kỷ — cảm thấy như ở nhà bất cứ nơi nào bầy đàn tình cờ có mặt, và chạy trốn như tránh cái chết mọi nỗ lực định cư dứt khoát."
+    },
+    {
+      "en_id": "V1-CH-P047+V1-CH-P048",
+      "en_page": "215-216",
+      "vi_id": "V1C07-P036",
+      "vi_page": 36,
+      "type": "2:1",
+      "vi_text": "Sự vô căn là đặc trưng của mọi tổ chức chủng tộc. Cái mà các phong trào Âu châu chủ tâm nhắm tới, sự biến đổi dân tộc thành một bầy đàn, có thể được quan sát như một cuộc thử nghiệm trong phòng thí nghiệm ở nỗ lực sớm sủa và buồn bã của bọn B¹⁸oers. Trong khi sự vô căn như một mục tiêu có ý thức thì trước hết dựa trên"
+    },
+    {
+      "en_id": "V1-CH-P049",
+      "en_page": 216,
+      "vi_id": "V1C07-P037",
+      "vi_page": 37,
+      "type": "1:1",
+      "vi_text": "sự oán hận một thế giới không có chỗ cho những con người \"dư thừa,\" đến mức sự hủy diệt của nó có thể trở thành một mục tiêu chánh trị tối cao, thì sự vô căn của bọn Boers là một kết quả tự nhiên của sự giải phóng sớm khỏi lao động và sự thiếu vắng hoàn toàn một thế giới do con người xây dựng."
+    },
+    {
+      "en_id": "V1-CH-P050",
+      "en_page": 216,
+      "vi_id": "V1C07-P038",
+      "vi_page": 38,
+      "type": "1:1",
+      "vi_text": "\"Người Voortrekker thực thụ ghét một ranh giới. Khi Chánh phủ Anh khăng khăng đòi ranh giới cố định cho Thuộc địa và cho các nông trại bên trong nó, có cái gì đó đã bị tước đi khỏi ông. . . . Chắc chắn tốt nhất là tự đưa mình qua biên giới, nơi có nước và đất tự do và không có Chánh phủ Anh để cấm các Luật Lang Thang và nơi người da trắng không thể bị lôi ra tòa để trả lời những lời than phiền của đầy tớ họ.\""
+    },
+    {
+      "en_id": "V1-CH-P051+V1-CH-P052",
+      "en_page": "216-216",
+      "vi_id": "V1C07-P039",
+      "vi_page": 39,
+      "type": "2:1",
+      "vi_text": "(Ibid., tr. 54-55). \"Cuộc Đại Di Cư, một phong trào độc nhất trong lịch sử thực dân\" (tr. 58) \"là sự thất bại của chính sách định cư thâm canh hơn. Tập quán đòi hỏi diện tích của cả một thị trấn ¹⁹Canada cho việc định cư của mười gia đình đã được mở rộng khắp Nam Phi. Nó khiến cho sự phân ly các chủng tộc da trắng và da đen trong các vùng định cư riêng biệt trở thành bất khả vĩnh viễn. . . . Bằng cách đưa bọn Boers ra khỏi tầm với của luật pháp Anh, Cuộc Đại Di Cư đã cho phép chúng thiết lập những quan hệ 'đúng đắn' với dân bản xứ\" (tr. 56). \"Về sau, Cuộc Đại Di Cư đã trở thành hơn một sự phản kháng; nó đã trở thành một cuộc nổi dậy chống lại bộ máy hành chính Anh, và viên đá tảng của chủ nghĩa phân biệt chủng tộc Anh-Boer của thế kỷ hai mươi\" (James, op. cit., p. 28)."
+    },
+    {
+      "en_id": "V1-CH-P053",
+      "en_page": 217,
+      "vi_id": "V1C07-P040",
+      "vi_page": 40,
+      "type": "1:1",
+      "vi_text": "sự oán hận một thế giới không có chỗ cho những con người \"dư thừa,\" đến mức sự hủy diệt của nó có thể trở thành một mục tiêu chánh trị tối cao, thì sự vô căn của bọn Boers là một kết quả tự nhiên của sự giải phóng sớm khỏi lao động và sự thiếu vắng hoàn toàn một thế giới do con người xây dựng. Cùng một sự tương đồng nổi bật ngự trị giữa các \"phong trào\" và cách diễn giải \"sự được chọn\" của bọn Boers. Nhưng trong khi sự được chọn của các phong trào Toàn Đức, Toàn Slav, hay Ba Lan Mê-si là một công cụ có ý thức hơn hay ít hơn cho sự thống trị, thì sự đồi bại Kitô giáo của bọn Boers lại bám rễ vững chắc trong một thực tại kinh khủng, nơi những \"người da trắng\" khốn khổ được thờ phụng như những vị thần bởi những \"người da đen\" không kém phần bất hạnh. Sống trong một môi trường mà chúng không có quyền lực biến thành một thế giới văn minh, chúng không thể khám phá ra giá trị nào cao hơn bản thân chúng. Tuy nhiên, điểm chính yếu là dù chủ nghĩa phân biệt chủng tộc xuất hiện như kết quả tự nhiên của một thảm họa hay như công cụ có ý thức để gây ra nó, nó luôn luôn gắn chặt với sự khinh bỉ lao động, sự oán hận giới hạn lãnh thổ, sự vô căn chung, và một đức tin tích cực vào sự được chọn thần thánh của chính mình."
+    },
+    {
+      "en_id": "V1-CH-P054",
+      "en_page": 217,
+      "vi_id": "V1C07-P041",
+      "vi_page": 41,
+      "type": "1:1",
+      "vi_text": "Sự cai trị Anh sớm ở Nam Phi, với các nhà truyền giáo, binh sĩ, và nhà thám hiểm của nó, đã không nhận ra rằng những thái độ của bọn Boers có một cơ sở nào đó trong thực tại. Họ đã không hiểu rằng sự thượng đẳng Âu châu tuyệt đối — mà rốt cuộc, họ cũng quan tâm đến nó không kém gì bọn Boers — khó có thể được duy trì trừ phi qua chủ nghĩa phân biệt chủng tộc, bởi vì sự định cư Âu châu lâu dài đã bị áp đảo về số lượng một cách tuyệt vọng; họ đã bị sốc \"nếu những người Âu châu định cư ở châu Phi lại hành xử như những kẻ man rợ chính chúng bởi vì đó là phong tục của xứ sở,\" và đối với những trí óc vị lợi đơn giản của họ, dường như là điên rồ khi ²⁰hy sinh năng suất và lợi nhuận cho thế giới bóng ma của những vị thần da trắng cai trị những cái bóng da đen. Chỉ với sự định cư của người Anh và các người Âu châu khác trong cơn sốt vàng thì họ mới dần dần thích nghi với một dân số mà không thể bị dụ dỗ trở lại nền văn minh Âu châu ngay cả bởi động cơ lợi nhuận, một dân số đã đánh mất liên lạc ngay cả với những khích lệ thấp kém hơn của con người Âu châu khi nó đã cắt đứt khỏi những động cơ cao hơn của ông, bởi vì cả hai đều mất ý nghĩa và sức hấp dẫn trong một xã hội nơi không ai muốn đạt được điều gì và mọi người đã trở thành một vị thần."
+    },
+    {
+      "en_id": "V1-CH-P055+V1-CH-P056",
+      "en_page": "217-218",
+      "vi_id": "V1C07-P042",
+      "vi_page": 42,
+      "type": "2:1",
+      "vi_text": "II: Vàng và Chủng Tộc NHỮNG MỎ KIM CƯƠNG ở Kimberley và các mỏ vàng ở Witwatersrand tình cờ nằm trong thế giới bóng ma của chủng tộc nầy, và \"một xứ sở đã thấy hết chuyến tàu nầy đến chuyến tàu khác chở di dân đi Tân Tây Lan và Úc đi qua mà không thèm để ý, giờ đây thấy những con người đổ nhào lên các bến tàu và vội vã đi lên vùng cao đến các mỏ. Phần lớn bọn họ là người Anh, nhưng trong số họ có hơn một chút từ Riga và Kiev, Hamburg và Frankfurt, Rotterdam và San Francisco.\" Tất cả bọn họ đều thuộc về \"một giai cấp người thích phiêu lưu và đầu cơ hơn là công nghiệp ổn định, và những kẻ không làm việc tốt trong ách của đời sống thông thường. . . . (Có) những kẻ đào mỏ từ Mỹ và Úc, những nhà đầu cơ Đức, thương nhân, chủ quán rượu, những con bạc chuyên nghiệp, luật sư, . . . các cựu sĩ quan lục quân và hải quân, những người con thứ của các gia đình danh giá . . . một sự tập hợp hỗn tạp kỳ diệu trong đó tiền chảy như nước từ sự sản xuất phi thường của mỏ.\" Họ được gia nhập bởi hàng nghìn dân bản xứ, những kẻ trước hết đến để \"đánh cắp kim cương và gạt tiền công của họ ra súng và thuốc nổ,\" nhưng nhanh chóng bắt đầu làm việc vì tiền công và trở thành nguồn cung lao động giá rẻ dường như vô tận khi \"vùng thực dân trì trệ nhất đột nhiên bùng nổ thành hoạt động.\""
+    },
+    {
+      "en_id": "V1-CH-P057",
+      "en_page": 218,
+      "vi_id": "V1C07-P043",
+      "vi_page": 43,
+      "type": "1:1",
+      "vi_text": "Sự dồi dào của dân bản xứ, của lao động giá rẻ, là sự khác biệt đầu tiên và có lẽ quan trọng nhất giữa cơn sốt vàng nầy với những cơn khác cùng loại. Chẳng bao lâu đã rõ ràng rằng đám đông từ bốn góc trời sẽ thậm chí không phải làm việc đào mỏ; dù sao đi nữa, sự hấp dẫn lâu dài của Nam Phi, nguồn tài nguyên lâu dài đã cám dỗ những kẻ phiêu lưu đến định cư lâu dài, không phải là vàng mà là nguyên liệu thô con người nầy, thứ hứa hẹn một sự giải phóng lâu dài khỏi lao động. Người Âu châu chỉ phục vụ như những giám sát viên và thậm chí không sản xuất ra lao động có tay nghề và kỹ sư, cả hai đều phải liên tục được nhập khẩu từ Âu châu."
+    },
+    {
+      "en_id": "V1-CH-P058",
+      "en_page": 218,
+      "vi_id": "V1C07-P044",
+      "vi_page": 44,
+      "type": "1:1",
+      "vi_text": "Thứ nhì về tầm quan trọng, chỉ sau, đối với kết cục cuối cùng, là sự kiện rằng cơn sốt vàng nầy đã không đơn giản bị bỏ mặc cho chính nó mà đã được tài trợ, tổ chức, và kết nối với nền kinh tế Âu châu thông thường qua sự giàu có dư thừa tích lũy và với sự giúp đỡ của các nhà tài chính Do Thái. Ngay từ đầu \"một trăm hay ngần ấy thương nhân Do Thái đã tụ tập như những con đại bàng trên con mồi của chúng\" thực ra đã hành động như những trung gian qua đó vốn Âu châu được đầu tư vào các ngành công nghiệp khai thác vàng và kim cương."
+    },
+    {
+      "en_id": "V1-CH-P059+V1-CH-P060",
+      "en_page": "218-218",
+      "vi_id": "V1C07-P045",
+      "vi_page": 45,
+      "type": "2:1",
+      "vi_text": "Phần duy nhất của dân số Nam Phi đã không có và không muốn có một phần trong các hoạt động đang bùng nổ đột ngột của xứ sở nầy là bọn Boers. Chúng ghét tất cả những kẻ ²¹uitlanders nầy, những kẻ không quan tâm đến quyền công dân nhưng lại cần và đạt được sự bảo hộ của Anh, qua đó dường ²²như củng cố ảnh hưởng của chánh phủ Anh ở Mũi. Bọn Boers phản ứng như chúng đã luôn phản ứng, chúng bán những tài sản đầy kim cương của chúng ở Kimberley và các nông trại với các mỏ vàng gần Johannesburg và di cư một lần nữa vào nội địa hoang dã. Chúng đã không hiểu rằng làn sóng mới nầy khác với các nhà truyền giáo, quan chức chánh phủ, hay những người định cư thông thường của Anh, và chúng chỉ nhận ra khi đã quá muộn rằng và chúng đã mất phần của chúng trong sự giàu có của cuộc săn vàng, rằng vị thần mới của Vàng không hề không thể hòa giải với thần tượng Máu của chúng, rằng đám đông mới cũng không sẵn lòng làm việc và cũng không đủ khả năng thiết lập một nền văn minh như chính chúng, và do đó sẽ miễn cho chúng sự khăng khăng khó chịu của các quan chức Anh về luật pháp và quan niệm Kitô giáo gây bực mình về sự bình đẳng con người."
+    },
+    {
+      "en_id": "V1-CH-P061",
+      "en_page": 218,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P062+V1-CH-P063",
+      "en_page": "219-219",
+      "vi_id": "V1C07-P046",
+      "vi_page": 46,
+      "type": "2:1",
+      "vi_text": "Bọn Boers sợ hãi và chạy trốn cái điều thực ra chưa bao giờ xảy ra, đó là, sự công nghiệp hóa xứ sở. Chúng đã đúng trong chừng mực mà sản xuất và văn minh bình thường quả thật đã tự động hủy diệt lối sống của một xã hội chủng tộc. Một thị trường bình thường cho lao động và hàng hóa đã thanh lý các đặc quyền của chủng tộc. Nhưng vàng và kim cương, chẳng bao lâu đã cung cấp sinh kế cho một nửa dân số Nam Phi, không phải là hàng hóa theo cùng một nghĩa và không được sản xuất theo cùng một cách như len ở Úc, thịt ở Tân Tây Lan, hay lúa mì ở Gia Nã Đại. Vị trí phi lý, không chức năng của vàng trong nền kinh tế đã khiến nó độc lập với các phương pháp sản xuất hợp lý, những phương pháp mà, dĩ nhiên, không bao giờ có thể dung thứ những sự chênh lệch huyễn hoặc giữa tiền công da đen và da trắng. Vàng, một đối tượng của đầu cơ và về bản chất phụ thuộc vào giá trị của nó trên các yếu tố chánh trị, đã trở thành \"dòng máu\""
+    },
+    {
+      "en_id": "V1-CH-P064",
+      "en_page": 219,
+      "vi_id": "V1C07-P047",
+      "vi_page": 47,
+      "type": "1:1",
+      "vi_text": "của Nam Phi nhưng nó không thể và đã không trở thành cơ sở của một trật tự kinh tế mới."
+    },
+    {
+      "en_id": "V1-CH-P065",
+      "en_page": 219,
+      "vi_id": "V1C07-P048+V1C07-P049",
+      "vi_page": "48-49",
+      "type": "1:2",
+      "vi_text": "Bọn Boers cũng sợ hãi chỉ riêng sự hiện diện của những kẻ uitlanders bởi vì chúng đã nhầm họ với những người định cư Anh. Tuy nhiên, những kẻ uitlanders chỉ đến duy nhất để làm giàu nhanh chóng, và chỉ những kẻ không hoàn toàn thành công hoặc những kẻ, như người Do Thái, không có quốc gia nào để trở về mới ở lại. Cả hai nhóm đều không quan tâm nhiều đến việc thiết lập một cộng đồng theo mô hình các quốc gia Âu châu, như những người định cư Anh đã làm ở Úc, Gia Nã Đại, và Tân Tây Lan. Chính Barnato đã vui vẻ khám phá ra rằng \"Chánh phủ Transvaal giống như không một chánh phủ nào khác trên thế giới. Quả thật nó không phải là một chánh phủ chút nào, mà là một công ty không giới hạn của khoảng hai mươi nghìn cổ đông.\" Tương tự, chính xác hơn là một chuỗi những sự hiểu lầm đã rốt cuộc dẫn đến cuộc ²³chiến tranh Anh-Boer, mà bọn Boers đã sai lầm tin rằng đó là \"sự kết tinh của cuộc tìm kiếm kéo dài của Chánh phủ Anh về một Nam Phi thống nhất,\" trong khi thực ra nó được thúc đẩy chủ yếu bởi các lợi ích đầu tư. Khi bọn Boers thua cuộc chiến, chúng đã không mất gì nhiều hơn cái mà chúng đã cố ý từ bỏ, tức là phần của chúng trong sự giàu có; nhưng chúng đã chắc chắn giành được sự đồng thuận của tất cả các phần tử Âu châu khác, bao gồm cả chánh phủ Anh, về tính vô luật pháp của một xã hội chủng tộc. Ngày nay, tất cả các khu vực của dân số, Anh hay Afrikander, công nhân có tổ chức hay nhà tư bản, đều đồng ý về vấn đề chủng tộc.\n\n\"Các mỏ vàng là dòng máu của Liên bang . . . một nửa dân số kiếm sống trực tiếp hay gián tiếp từ ngành công nghiệp khai thác vàng, và . . . một nửa tài chính của chánh phủ bắt nguồn trực tiếp hay gián tiếp từ việc khai thác vàng\" (Kiewiet, op. cit., p. 155). Xem Paul H. ²⁴Emden, Jews of Britain, A Series of Biographies, London, 1944, chương \"From Cairo to the Cape.\" và trong khi sự trỗi dậy của nước Đức Nazi và nỗ lực có ý thức của nó nhằm biến đổi dân tộc Đức thành một chủng tộc đã củng cố đáng kể vị thế chánh trị của bọn Boers, thì thất bại của Đức đã không làm suy yếu nó."
+    },
+    {
+      "en_id": "V1-CH-P066",
+      "en_page": 219,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P067+V1-CH-P068",
+      "en_page": "220-220",
+      "vi_id": "V1C07-P050",
+      "vi_page": 50,
+      "type": "2:1",
+      "vi_text": "Bọn Boers ghét và sợ các nhà tài chính hơn những người ngoại quốc khác."
+    },
+    {
+      "en_id": "V1-CH-P069+V1-CH-P070",
+      "en_page": "220-220",
+      "vi_id": "V1C07-P051",
+      "vi_page": 51,
+      "type": "2:1",
+      "vi_text": "Bằng cách nào đó chúng hiểu rằng nhà tài chính là một nhân vật then chốt trong sự kết hợp của sự giàu có dư thừa và những con người dư thừa, rằng chức năng của ông là biến cuộc săn vàng về bản chất chỉ là tạm thời thành một công việc rộng lớn hơn và lâu dài hơn nhiều. Cuộc chiến với người Anh, hơn nữa, chẳng bao lâu đã phơi bày một khía cạnh còn quyết định hơn; khá rõ ràng rằng nó đã được thúc đẩy bởi các nhà đầu tư ngoại quốc, những kẻ đòi hỏi sự bảo hộ của chánh phủ đối với những lợi nhuận to lớn của họ ở các xứ sở xa xôi như một lẽ đương nhiên — như thể các đội quân tham chiến chống lại các dân tộc ngoại quốc chẳng là gì khác hơn những lực lượng cảnh sát bản xứ dính vào một cuộc ẩu đả với những tên tội phạm bản xứ. Đối với bọn Boers, chẳng khác gì mấy việc những con người đã đưa loại bạo lực nầy vào những công việc mờ ám của sản xuất vàng và kim cương không còn là các nhà tài chính nữa, mà là những kẻ bằng cách nào đó đã trỗi lên từ chính đám đông và, như ²⁵Cecil Rhodes, tin ít vào lợi nhuận hơn là vào bành trướng vì bành trướng. Các nhà tài chính, những kẻ phần lớn là người Do Thái và chỉ là những đại diện, chứ không phải chủ sở hữu, của số vốn dư thừa, đã không có ảnh hưởng chánh trị cần thiết cũng không đủ quyền lực kinh tế để đưa các mục đích chánh trị và việc sử dụng bạo lực vào đầu cơ và cờ bạc."
+    },
+    {
+      "en_id": "V1-CH-P071",
+      "en_page": 220,
+      "vi_id": "V1C07-P052",
+      "vi_page": 52,
+      "type": "1:1",
+      "vi_text": "Không nghi ngờ gì, các nhà tài chính, dù rốt cuộc không phải là yếu tố quyết định trong vị trí nầy; ngoài ra lợi nhuận từ đầu tư ở các quốc gia ngoại quốc chẳng bao lâu đã tăng với tốc độ nhanh hơn nhiều so với lợi nhuận thương mại, đến mức các thương nhân và nhà buôn đã mất vị trí tối thượng vào tay nhà tài chính. Đặc tính kinh tế chính của nhà tài chính là ông kiếm lợi nhuận không phải từ sản xuất và khai thác hay trao đổi hàng hóa hay ngân hàng thông thường, mà chỉ qua hoa hồng. Điều nầy quan trọng trong bối cảnh của chúng ta bởi vì nó ban cho ông cái thoáng không thực, của hiện hữu bóng ma và sự vô ích thiết yếu ngay cả trong một nền kinh tế bình thường, những thứ đặc trưng cho rất nhiều biến cố Nam Phi. Các nhà tài chính chắc chắn đã không bóc lột bất cứ ai và họ đã có ít quyền kiểm soát nhất đối với diễn tiến của các công việc kinh doanh của họ, dù chúng hóa ra là những vụ lừa đảo tầm thường hay những doanh nghiệp vững chắc được xác nhận muộn màng."
+    },
+    {
+      "en_id": "V1-CH-P072+V1-CH-P073",
+      "en_page": "220-221",
+      "vi_id": "V1C07-P053",
+      "vi_page": 53,
+      "type": "2:1",
+      "vi_text": "Đặc biệt tiêu biểu trong phương diện nầy là thái độ của Barnato khi đến lúc sáp nhập công việc kinh doanh của ông với nhóm Rhodes. \"Đối với Barnato sự sáp nhập chẳng là gì khác hơn một giao dịch tài chính mà trong đó ông muốn kiếm tiền. . . . Do đó ông mong muốn rằng công ty không nên dính líu gì đến chánh trị. Tuy nhiên Rhodes không chỉ là một nhà kinh doanh. . . .\" Điều nầy cho thấy Barnato đã sai lầm đến dường nào khi ông nghĩ rằng \"nếu tôi đã được giáo dục như Cecil Rhodes thì đã không có một Cecil Rhodes\" (ibid.)."
+    },
+    {
+      "en_id": "V1-CH-P074",
+      "en_page": 221,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P075+V1-CH-P076",
+      "en_page": "221-221",
+      "vi_id": "V1C07-P054",
+      "vi_page": 54,
+      "type": "2:1",
+      "vi_text": "Sự gia tăng lợi nhuận từ đầu tư ngoại quốc và sự giảm sút tương đối của doanh nghiệp công nghiệp ngoại quốc và những kẻ săn may trong thế giới lao động hợp pháp đặc trưng cho khía cạnh kinh tế của chủ nghĩa đế quốc. Năm 1899, người ta ước tính rằng toàn bộ thương mại ngoại quốc và thuộc địa của Anh chỉ mang lại cho bà một thu nhập 18 triệu bảng, trong khi cùng năm ấy lợi nhuận từ đầu tư ngoại quốc lên tới 90 hay 100 triệu bảng. Xem J. A. Hobson, Imperialism, London, 1938, tr. 53 và tiếp theo. Rõ ràng là đầu tư đòi hỏi một chính sách khai thác dài hạn có ý thức hơn nhiều so với thương mại đơn thuần."
+    },
+    {
+      "en_id": "V1-CH-P077+V1-CH-P078",
+      "en_page": "222-222",
+      "vi_id": "V1C07-P055",
+      "vi_page": 55,
+      "type": "2:1",
+      "vi_text": "Cũng đáng kể là chính phần tử đám đông trong dân tộc Do Thái mới là những kẻ đã biến thành nhà tài chính. Đúng là việc khám phá các mỏ vàng ở Nam Phi đã trùng hợp với những cuộc pogrom hiện đại đầu tiên ở Nga, đến mức một dòng nhỏ di dân Do Thái đã đến Nam Phi. Tuy nhiên, ở đó họ khó có thể đóng một vai trò trong đám đông quốc tế của những kẻ tuyệt vọng và những kẻ săn may nếu một vài nhà tài chính Do Thái đã không ở đó trước họ và đã ngay lập tức quan tâm đến những người mới đến, những kẻ rõ ràng có thể đại diện cho họ trong dân số."
+    },
+    {
+      "en_id": "V1-CH-P079+V1-CH-P080",
+      "en_page": "222-222",
+      "vi_id": "V1C07-P056",
+      "vi_page": 56,
+      "type": "2:1",
+      "vi_text": "Các nhà tài chính Do Thái đến từ hầu như mọi quốc gia trên lục địa, nơi mà xét theo giai cấp, họ đã dư thừa như những người di dân Nam Phi khác. Họ khá khác với vài gia đình Do Thái danh giá đã được thiết lập mà ảnh hưởng của họ đã đều đều giảm sút sau 1820, và vào hàng ngũ của những gia đình nầy họ do đó không còn có thể bị đồng hóa nữa. Họ thuộc về tầng lớp mới của các nhà tài chính Do Thái mà, từ những năm bảy mươi và tám mươi trở đi, chúng ta tìm thấy ở tất cả các thủ đô Âu châu, nơi họ đã đến, phần lớn sau khi đã rời các quốc gia gốc của họ, để thử vận may trong canh bạc thị trường chứng khoán quốc tế. Họ đã làm điều nầy ở khắp nơi để nỗi kinh hãi to lớn của các gia đình Do Thái lớn tuổi hơn, những kẻ quá yếu để ngăn chặn sự vô liêm sỉ của những người mới đến và do đó chỉ quá vui mừng nếu những kẻ sau nầy quyết định chuyển địa hạt hoạt động của họ ra hải ngoại. Nói cách khác, các nhà tài chính Do Thái đã trở nên dư thừa trong ngân hàng Do Thái hợp pháp cũng như sự giàu có mà họ đại diện đã trở nên dư thừa trong"
+    },
+    {
+      "en_id": "V1-CH-P081+V1-CH-P082",
+      "en_page": "222-223",
+      "vi_id": "V1C07-P057",
+      "vi_page": 57,
+      "type": "2:1",
+      "vi_text": "So sánh chương v, ghi chú 34."
+    },
+    {
+      "en_id": "V1-CH-P083+V1-CH-P084",
+      "en_page": "223-223",
+      "vi_id": "V1C07-P058",
+      "vi_page": 58,
+      "type": "2:1",
+      "vi_text": "Sự gia tăng lợi nhuận từ đầu tư ngoại quốc và sự giảm sút tương đối của doanh nghiệp công nghiệp ngoại quốc và những kẻ săn may trong thế giới lao động hợp pháp đặc trưng cho khía cạnh kinh tế của chủ nghĩa đế quốc. Năm 1899, người ta ước tính rằng toàn bộ thương mại ngoại quốc và thuộc địa của Anh chỉ mang lại cho bà một thu nhập 18 triệu bảng, trong khi cùng năm ấy lợi nhuận từ đầu tư ngoại quốc lên tới 90 hay 100 triệu bảng. Xem J. A. Hobson, Imperialism, London, 1938, tr. 53 và tiếp theo. Rõ ràng là đầu tư đòi hỏi một chính sách khai thác dài hạn có ý thức hơn nhiều so với thương mại đơn thuần.\n\n=== FOOTNOTES ===\n\n¹ PHẦN BA: TÍNH CHẤT ĐẾ QUỐC CỦA CHÍNH TRỊ QUAN LIỀU TRONG HAI thiết bị chính trị chính của cai trị đế quốc, chủng tộc được khám phá ở Nam Phi và quan liêu ở Algeria, Ai Cập, và Ấn Độ; thứ nhất ban đầu là phản ứng khó có ý thức đối với những bộ lạc mà người Âu châu xấu hổ và sợ hãi trước nhân loại của chúng, trong khi thứ hai là kết quả của chính quyền mà người Âu châu đã cố gắng cai trị những dân tộc nước ngoài mà họ cảm thấy hoàn toàn thấp kém mình và đồng thời cần sự bảo hộ đặc biệt của họ. Chủng tộc, nói cách khác, là một con đường trốn tránh vào sự vô trách nhiệm nơi không còn sự gì con người có thể tồn tại, và quan liêu là kết quả của một trách nhiệm mà không người đàn ông nào có thể gánh cho đồng loại mình và không dân tộc nào cho dân tộc khác. Cảm giác trách nhiệm phóng đại của những quan liêu Anh tại Ấn Độ những kẻ tiếp nối 'những kẻ phá vỡ pháp luật' của Burke có cơ sở vật chất trong việc Đế quốc Anh thực sự được giành được trong 'một cơn vui sướng thiếu suy nghĩ.' Những người, do đó, những kẻ đối mặt với sự việc đã thành và việc giữ gìn cái đã thành của họ qua một sự ngẫu nhiên, phải tìm một cách giải thích có thể biến ngẫu nhiên thành một hành động có ý chí. Những thay đổi lịch sử về sự việc đã được thực hiện qua huyền thoại\n² Theodore Herzl, Der Judenstaat, 1896 — về chủng tộc như nguyên lý của thân thể chính trị.\n³ NGHIÊU ĐẤU CHỦ NGHĨA Những người Boers là nhóm người Âu châu đầu tiên trở nên hoàn toàn xa lánh khỏi niềm tự hào mà người phương Tây cảm thấy khi sống trong một thế giới được tạo ra và chế tác bởi chính mình.\n⁴ \"Hãy tiêu diệt hết lũ súc vật\" — lời gọi đến của bọn Boers trước sự áp đảo của châu Phi.\n⁵ Lời phát biểu của Wilhelm II gửi đoàn vĩ chinh Đức tại Nghĩa Hòa Đoàn, 1900 — so sánh người Đức với người Hun dưới quyền Attila.\n⁶ Cuộc 달려 tìm vàng trở thành một doanh nghiệp đế quốc toàn diện chỉ sau khi Cecil Rhodes đã tước đoạt của người Do Thái, nắm lấy chính sách đầu tư từ tay Anh vào tay mình, và trở thành nhân vật trung tâm tại Cape. Bảy mươi lăm phần trăm cổ tức trả cho cổ đông ra nước ngoài, và đại đa số trong số đó về Anh. Rhodes thành công trong việc thu hút Chính phủ Anh vào việc kinh doanh của ông, thuyết phục họ rằng sự mở rộng và xuất khẩu công cụ bạo lực là cần thiết để bảo vệ đầu tư, và chính sách như vậy là một bổn mạng thiêng liêng của mọi chính phủ quốc gia. Về mặt khác, ông đã đưa vào tại chính Cape chính sách kinh tế đế quốc điển hình là bỏ bê mọi doanh nghiệp công nghiệp không thuộc về cổ đông vắng mặt, đến nỗi cuối cùng không chỉ các công ty khai thác vàng mà chính phủ bản thân cũng khuyến khích việc khai thác những mỏ kim loại nền dồi dào và sản xuất hàng tiêu dùng.\n⁷ Một sự thay đổi thái độ đối với người có màu da ngay lập tức được cảm thấy ở châu Á, nơi lần đầu tiên con người được đối xử gần như giống hệt như những kẻ man rợ châu Phi đã khiến người Âu literal sợ hãi đến mất trí. Khác biệt chỉ là ở đây không thể có cái cớ và không có lý do con người có thể hiểu được để đối xử với người Ấn Độ và người Trung Quốc như thể họ không phải là con người. Thực vậy, chỉ ở đây mới bắt đầu tội ác thực sự, vì ở đây mọi người lẽ ra phải biết mình đang làm gì. Thật là khái niệm chủng tộc ở châu Á được sửa đổi chút ít; 'chủng loại cao và thấp,' như 'người da trắng' sẽ nói khi gánh vác gánh nặng của mình, vẫn chỉ ra một thang độ và khả năng phát triển dần dần, và ý tưởng nầy cách nào đó thoát khỏi khái niệm hai loài động vật hoàn toàn khác biệt. Mặt khác, vì nguyên lý chủng tộc đã thay thế khái niệm cũ về những dân tộc xa lạ và dị thường ở châu Á, nó là một vũ khí chi phối và bóc lột được áp dụng có ý thức nhiều hơn so với ở châu Phi. Kém quan trọng ngay lập tức nhưng quan trọng hơn cho các chánh phủ toàn trị là trải nghiệm khác ở xã hội chủng tộc châu Phi, rằng động cơ lợi nhuận không phải thiêng liêng và có thể bị bác bỏ, rằng xã hội có thể hoạt động theo những nguyên lý khác ngoài kinh tế, và những hoàn cảnh như vậy có thể có lợi cho những kẻ mà dưới điều kiện sản xuất lý trí hóa và hệ thống tư bản chủ nghĩa sẽ thuộc về những kẻ nghèo khó. Xã hội chủng tộc Nam Phi đã dạy cho đám đông bài học vĩ đại mà nó luôn có một tiền cảm hỗn loạn, rằng qua bạo lực thuần túy một nhóm nghèo khó có thể tạo ra một giai cấp thấp hơn mình, rằng为此目的它甚至不需要一场革命，而是可以与统治阶级的集团联合在一起，并且外国或落后的民族为此提供了最好的机会。非洲经验的全部影响首先是由暴民领袖如卡尔·彼得斯意识到的，他们决定自己也要. . .\n⁸ Kiewiet, op. cit., tr. 13. CO 'Khi các nhà kinh tế học tuyên bố tiền lương cao là một dạng trợ cấp, và lao động được bảo hộ là không kinh tế, câu trả lời được đưa ra là hy sinh đó là đáng làm nếu những yếu tố bất hạnh trong dân số da trắng cuối cùng tìm được vị thế vững chắc trong cuộc sống hiện đại.' 'Nhưng không chỉ ở Nam Phi một mình tiếng nói của nhà kinh tế học truyền thống mới bị bỏ qua kể từ cuối Chiến tranh Lớn. . . . Trong một thế hệ thấy Anh bỏ tự do buôn bán, Mỹ bỏ chuẩn vàng, Đế quốc Thứ ba ôm tự cấp tự cấp, . . . sự kiên quyết của Nam Phi rằng đời sống kinh tế của nó phải được tổ chức để bảo vệ vị thế thống trị của chủng tộc da trắng không hề quá bất hợp lý' (Kiewiet, op. cit., tr. 224 và 245). TRANG_MỚI 2Qg NGHIÊU ĐẤU CHỦ NGHĨA từ thời cổ đại. và những huyền thoại do trí thức Anh chế tác đã đóng vai trò quyết định trong việc hình thành quan liêu và đặc vụ tình báo của Anh. Huyền thoại luôn đóng vai trò mạnh mẽ trong việc tạo ra lịch sử. Con người, không được ban cho ơn xá để làm vô hiệu những gì đã làm, người luôn là người thừa kế không được hỏi ý kiến của hành động của người khác, và người luôn bị gánh nặng với một trách nhiệm dường như là hậu quả của một chuỗi sự kiện không bao giờ kết thúc thay vì những hành động có ý thức, đòi hỏi một sự giải thích và diễn giải của quá khứ trong đó chìa khóa bí mật của số phận tương lai của mình dường như được giấu kín. Huyền thoại là nền tảng tinh thần của mọi thành phố cổ đại, đế quốc, dân tộc, hứa hẹn sự dẫn dắt an toàn qua những không gian vô tận của tương lai. Mặc dù không bao giờ liên hệ sự việc một cách tin cậy, nhưng luôn biểu đạt ý nghĩa thật của chúng, chúng cung cấp một sự thật vượt quá thực tại, một sự ghi nhớ vượt quá ký ức. Những giải thích huyền thoại về lịch sử luôn đóng vai trò như những sự chỉnh sửa muộn màng của sự thật và sự kiện thật, những thứ cần thiết chính vì chính lịch sử sẽ bắt con người chịu trách nhiệm cho những hành động họ không làm và những hậu quả họ chưa bao giờ dự thấy. Sự thật của huyền thoại cổ xưa. . .\n⁹ Lord Selbourne năm 1907: \"Người da trắng ở Nam Phi đã cam kết vào một con đường mà ít có quốc gia nào đã dẫm lên trước họ, và hầu như không một quốc gia nào dẫm lên mà thành công.\" Xem Kiewiet, op. cit., chương 6. ¹¹ Xem đặc biệt chương iii của Kiewiet, op. cit.\n¹⁰ Hai yếu tố vật chất chính trong sự phát triển của dân Boers là loại đất cực kỳ tồi chỉ có thể dùng để chăn nuôi bò theo quy mô rộng, và dân số người đen rất lớn được tổ chức thành các bộ lạc và sống bằng cách săn bắt du mục. Loại đất tồi làm cho việc định canh đặc được trở nên không thể và ngăn cản những người định cư Hà Lan không thể theo mô hình tổ chức làng xã của quê hương. Những gia đình đông con, bị cô lập lẫn nhau bởi những không gian hoang dã rộng lớn, bị buộc phải tổ chức theo kiểu gia phả và chỉ có mối đe dọa luôn hiện hữu từ kẻ thù chung, những bộ lạc người đen đông đảo hơn nhiều, mới gắn kết họ lại với nhau. (Kiewiet, op. cit., tr. 13).\n¹¹ Vì sự kỷ luật và tổ chức quân sự bản thân chúng không thể... Hai, Nô lệ và người Hottentot cùng khiến những thay đổi đáng chú ý trong tư duy và thói quen của những người định cư, vì khí hậu và địa lý không phải là những yếu tố đơn độc hình thành nên những nét đặc trưng của chủng tộc Boers. Nô lệ và hạn hán, người Hottentot và sự cô lập, lao động rẻ và đất đai, đã kết hợp tạo nên các thể chế và thói quen của xã hội Nam Phi. Những con trai con gái sinh ra từ những người Hà Lan và Huguenot kiên cường học để xem công việc ruộng đồng và mọi lao động thể chất khổ sở như là chức năng của một chủng tộc nô lệ (Kiewiet, op. cit., tr. 21). Xem James, op. cit., tr. 28. TRANG_MỚI CHỦNG TỘC VÀ QUAN LIỀU 193 không thể thiết lập một thể chế chính trị, sự hủy diệt vẫn còn là một hồi ký chưa được ghi chép trong một quá trình không thực, không thể hiểu được mà con người không thể chấp nhận và do đó lịch sử loài người không ghi nhớ. Nô lệ trong trường hợp của người Boers là một dạng điều chỉnh của một dân tộc Âu châu đến một chủng tộc đen,\n¹² Trong những người bản xứ, người Boers đã khám phá ra 'nguyên liệu thô' duy nhất mà châu Phi cung cấp dồi dào và họ sử dụng chúng không để sản xuất của cải mà chỉ cho những yếu tố tối thiểu của sự sinh tồn. Những nô lệ đen ở Nam Phi nhanh chóng trở thành bộ phận duy nhất của dân số thực sự lao động. Lao động của họ mang đầy đủ những bất lợi đã biết của lao động nô lệ, như thiếu chủ động, lười biếng, lơ là dụng cụ, và kém hiệu quả chung. Vì vậy công việc của họ chỉ vừa đủ nuôi sống chủ nhân của họ và chưa bao giờ đạt đến mức sung túc tương đối để nuôi dưỡng nền văn minh. Chính sự phụ thuộc tuyệt đối vào lao động của người khác và sự khinh thường hoàn toàn đối với lao động và năng suất dưới bất kỳ hình thức nào đã biến người Hà Lan thành người Boers và ban cho khái niệm chủng tộc của họ một nghĩa lý kinh tế đặc biệt.\n¹³ \"Lịch sử thực sự của việc thực dân hóa Nam Phi mô tả sự lớn lên, không phải của một khu định cư của người Âu châu, mà của một xã hội hoàn toàn mới và độc đáo của các chủng tộc và màu da và trình độ văn hóa khác nhau, được tạo hình bởi những xung đột của di truyền chủng tộc và những đối lập của các nhóm xã hội bất bình đẳng\" (Kiewiet, op. cit., p. 19).\n¹⁴ Lịch sử thực sự của việc thực dân hóa Nam Phi miêu tả sự vươn lớn, không phải của một khu định cư của người Âu châu, mà của một xã hội hoàn toàn mới và độc đáo của các chủng tộc và màu da và trình độ văn hóa khác nhau, được tạo hình bởi những xung đột của di truyền chủng tộc và những đối lập của các nhóm xã hội bất bình đẳng (Kiewiet, op. cit., tr. 19). Kiewiet, op. cit., tr. 19. 'Xã hội của người Boers] có tính chất nổi loạn, nhưng không phải là cách mạng (ibid., tr. 58).\n¹⁵ \"Chủng tộc của họ là chứng chỉ ưu việt đối với người bản xứ, và làm lao động chân tay mâu thuẫn với nhân cách được ban cho bởi chủng tộc của chúng... Sự kháng cự nầy biến đổi, ở những kẻ bị suy đồi nhất, thành một đòi hỏi quyền được施舍 như một quyền lợi\" (Kiewiet, op. cit., tr. 216). Không chỉ vì chúng không có gì để mất ngoài việc giữ được thành viên trong cộng đồng da trắng, mà còn vì khái niệm chủng tộc dường như xác định hoàn cảnh của chính chúng còn đầy đủ hơn so với những nô lệ trước đây của chúng, những kẻ đang trên con đường trở thành công nhân, một phần bình thường của văn minh loài người.\n¹⁶ Kiewiet (op. cit., tr. 138-39) nhắc đến, tuy nhiên, một 'tập hợp hoàn cảnh' khác: 'Mọi nỗ lực của Chính phủ Anh để đạt được nhượng bộ hoặc cải cách từ Chính phủ Transvaal làm cho nó bất khả kháng trở thành người đại diện của những ông lớn khai thác mỏ. . . . Anh trao hỗ trợ của mình, dù điều này có được nhận ra rõ ràng tại Downing Street hay không, cho vốn và đầu tư khai thác mỏ.' TRANG_MỚI 2QQ NGHIÊU ĐẤU CHỦ NGHĨA của một xã hội chủng tộc.' Ngày nay, mọi tầng lớp dân số, người Anh hay người Afrikander, công nhân tổ chức hay chủ tư bản, đều thống nhất về vấn đề chủng tộc, và trong khi sự trỗi dậy của Đức Quốc xã và nỗ lực có ý thức biến người Đức thành một chủng tộc đã củng cố đáng kể vị thế chính trị của người Boers, thất bại của Đức không làm suy yếu nó. Người Boers ghét và sợ những nhà tài chính hơn những người nước ngoài khác. Họ cách đó hiểu rằng nhà tài chính là nhân vật chìa khóa trong sự kết hợp của của cải dư thừa và con người dư thừa, rằng đó là chức năng của ông ta biến cuộc săn vàng về bản chất nhất thời thành một việc kinh doanh rộng rãi và bền vững hơn. Cuộc chiến tranh với người Anh, hơn nữa, sớm chứng minh một khía cạnh quyết định hơn nữa; thật rõ ràng là nó được thúc đẩy bởi các nhà đầu tư nước ngoài những kẻ đòi hỏi sự bảo vệ của chính phủ đối với lợi nhuận khổng lồ của họ ở những xứ sở xa xôi như một điều hiển nhiên — như thể những quân đội tham gia chiến tranh chống lại dân tộc nước ngoài không gì hơn là lực lượng cảnh sát bản xứ tham gia chiến đấu với tội phạm bản xứ. Người Boers không quá quan tâm rằng những người đàn ông đã đưa loại bạo lực này vào những vụ việc bóng tối của sản xuất vàng và kim cương không còn là những nhà tài chính, mà là những kẻ đã cách đó trỗi dậy từ đám đông chính nó và, như Cecil Rhodes, tin ít vào lợi nhuận hơn vào sự mở rộng vì chính sự mở rộng.*= Những nhà tài chính, chủ yếu là người Do Thái và chỉ là người đại diện, không phải chủ sở hữu, của vốn dư thừa, không có ảnh hưởng chính trị cần thiết cũng không đủ quyền lực kinh tế. . .\n¹⁷ 'Chủng tộc của họ là chứng chỉ ưu việt của họ đối với người bản xứ, và làm lao động chân tay mâu thuẫn với nhân cách được ban cho họ bởi chủng tộc của họ. . . . Một sự khựng lại nầy, ở những kẻ bị suy đạo nhất, biến chất thành một đòi hỏi từ thiện như một quyền lợi (Kiewiet, op. cit., tr. 216). TRANG_MỚI CHỦNG TỘC VÀ QUAN LIỀU 195 không chỉ vì họ không có gì để mất ngoài việc là thành viên của cộng đồng người da trắng, mà còn vì khái niệm chủng tộc dường như xác định điều kiện của chính họ đầy đủ hơn nhiều so với điều kiện của những nô lệ trước đây của họ, những kẻ đang trên đường trở thành công nhân, một bộ phận bình thường của văn minh loài người. Chủ nghĩa chủng tộc như một công cụ cai trị đã được sử dụng trong xã hội nầy của người da trắng và người da đen trước khi chủ nghĩa đế quốc khai thác nó như một ý tưởng chính trị chủ yếu. Cơ sở của nó, và cái cớ của nó, vẫn là chính trải nghiệm, một trải nghiệm kinh hoàng về cái gì đó dị chất vượt qua trí tưởng tượng hoặc sự hiểu biết; thật là cám dỗ khi đơn giản tuyên bố rằng đó không phải là con người. Tuy nhiên, vì bất chấp mọi giải thích ý thức hệ những người đàn ông đen cứng đầu kiên trì giữ lại đặc điểm con người của họ, những 'người da trắng' không thể không xem lại nhân loại của chính họ và quyết định rằng chính họ là hơn con người và rõ ràng được Chúa chọn để làm thần thánh của người đen. Kết luận nầy là hợp lý và không thể tránh khỏi nếu người ta muốn phủ định triệt để mọi liên kết chung với những kẻ man rợ; trong thực tế nó có nghĩa là lần đầu tiên Kitô giáo không thể đóng vai trò là một rào cản quyết định đối với những biến dạng nguy hiểm của ý thức tự tôi của con người, một tiền điềm cho sự vô hiệu thiết yếu của nó trong các xã hội chủng tộc gần đây hơn.\n¹⁸ Dự án khai thác mỏ và công nghiệp Nam Phi (Kiewiet, op. cit., tr. 96). J. A. Froude, ibid. TRANG_MỚI CHỦNG TỘC VÀ QUAN LIỀU 799 và họ đã mất đi phần của mình trong của cải của cuộc săn vàng rằng thần tượng mới Vàng hoàn toàn không mâu thuẫn với thần tượng của họ là Máu, rằng đám đông mới cũng không muốn lao động và cũng không đủ trình độ để thiết lập một văn minh như chính họ, và do đó sẽ làm cho họ tránh được sự kiên trì phiền toái của quan lại Anh về pháp luật và khái niệm bình đẳng con người của các nhà truyền giáo Kitô giáo mang lại sự khó chịu. Người Boers sợ hãi và trốn tránh chính điều không bao giờ xảy ra, tức là công nghiệp hóa đất nước. Họ đúng ở chỗ sản xuất và văn minh bình thường sẽ thực sự tự động hủy diệt lối sống của một xã hội chủng tộc. Một thị trường lao động và hàng hóa bình thường sẽ thanh lý đặc quyền của chủng tộc. Nhưng vàng và kim cương, sớm cung cấp sinh kế cho một nửa dân số Nam Phi, không phải là hàng hóa theo cùng một ý nghĩa và không được sản xuất theo cùng một cách như lông cừu ở Australia, thịt ở New Zealand, hay lúa mì ở Canada. Vị trí phi lý trí, phi chức năng của vàng trong kinh tế làm cho nó độc lập với các phương pháp sản xuất lý trí, những phương pháp tất nhiên không bao giờ dung được những chênh lệch kỳ diệu giữa tiền lương người đen và người trắng. Vàng, một vật thể cho sự 투기 và về bản chất phụ thuộc vào các yếu tố chính trị trong giá trị của nó, trở thành 'huyết mạch' của Nam Phi.\n¹⁹ Và đối với tâm trí thực dụng đơn giản của họ, hy sinh năng suất và lợi nhuận cho thế giới ảo của những vị thần da trắng cai trị qua bóng ma người đen dường như là sự ngu dốt. Chỉ khi những người Anh và các Âu châu khác định cư trong đợt 달려 tìm vàng mà họ dần dần thích nghi với một dân số không thể bị dụ dỗ quay lại văn minh Âu châu ngay cả bằng động cơ lợi nhuận, vì động cơ nầy đã mất liên lạc ngay cả với những động cơ thấp hơn của người Âu khi nó đã cắt đứt liên lạc với những động cơ cao hơn, bởi vì cả hai đều mất đi ý nghĩa và sức hút trong một xã hội nơi không ai muốn đạt được gì và mọi người đều đã trở thành thần thánh. PHẦN HAI: VÀNG VÀ CHỦNG TỘC CÁC MỎ KIM CƯƠNG CỦA Kimberley và mỏ vàng của Witwatersrand tình cờ nằm trong thế giới ảo của chủng tộc nầy, và 'một mảnh đất đã thấy xuồng sau xuồng những người di cư cho New Zealand và Australia đi qua mà không chú ý bây giờ thấy những người đàn ông xô đẩy lên bến cảng và vội vã. Hầu hết họ là người Anh, nhưng trong số họ có không ít từ Riga và Kiev, Hamburg và Frankfurt, Rotterdam và San Francisco.' 'Tất cả họ thuộc về \"một giai cấp những người ưa thích phiêu lưu và 투기 hơn là công nghiệp ổn định, và những người không làm việc tốt trong cương vị bình thường của cuộc sống. . . . (Có] những người đào mỏ từ Mỹ và Australia, những nhà 투기 người Đức, thương nhân, chủ quán rượu, những cờ bạc chuyên nghiệp, luật sư, . . . cựu sĩ quan quân đội và hải quân, con trai thứ của các gia đình tốt. . . một tập hợp kỳ diệu hỗn tạp trong đó tiền bạc chảy như nước từ sự sản xuất kỳ diệu của mỏ.' Họ được gia nhập bởi hàng ngàn người bản xứ những kẻ đầu tiên đến để 'ăn cắp kim cương và chậm trễ cái. . .\n²⁰ Nhà thờ Câu cải Hòa Lan đã đứng ở tiền tuyến trong cuộc đấu tranh của người Boers chống lại ảnh hưởng của các nhà truyền giáo Kitô giáo tại Cape. Năm 1944, tuy nhiên, họ đi xa hơn một bước và thông qua 'không có một tiếng phản đối nào' một nghị án chống lại hôn nhân của người Boers với công dân nói tiếng Anh. (Theo Cape Times, bài chủ bút ngày 18 tháng 7 năm 1944. Trích từ New Africa, Hội đồng về Vụ việc Phi châu. Bản tin Hàng tháng, tháng 10 năm 1944.) Kiewiet (op. cit., tr. 181) nhắc đến 'chủ thuyết chủng tộc ưu việt được rút ra từ Kinh Thánh và được củng cố bởi cách giải thích phổ biến mà thế kỷ mười chín đặt lên lý thuyết của Darwin.' 'Đấng Thượng Đế của Cựu Ước đã gần như trở thành một nhân vật dân tộc đối với họ cũng như Ngài là đối với người Do Thái. . . . Tôi nhớ một cảnh gây ấn tượng sâu sắc tại một câu lạc bộ Cape Town, nơi một người Anh dũng cảm, ăn uống tình cờ với ba hoặc bốn người Hà Lan, dám nhận xét rằng Chúa Kitô là người không phải Âu châu và về mặt pháp lý, Ngài sẽ là một người nhập cư bị cấm tại Liên bang Nam Phi. Những người Hà Lan bị điện giật bởi lời nói đó đến nỗi suýt té khỏi ghế' (Barnes, op. cit., tr. 33). 'Đối với nông dân Boers, sự phân biệt và sự hạ thấp của người bản xứ được định luật bởi Chúa, và tranh luận trái lại là tội ác và lời nói phạm thượng' (Norman Bentwich, 'Nam Phi. Vương quốc của Vấn đề Chủng tộc.' Trong Political Quarterly, 1939, Vol. X, S. 3). 'Cho đến ngày nay nhà truyền giáo đối với người Boers là kẻ phản bội cơ bản, người da trắng đứng về phía người đen chống lại người trắng' (S. Gertrude Millin, Rhodes, Luân Đôn, 1933, tr. 38). TRANG_MỚI .Q\n²¹ Nhưng nó không thể và cũng không trở thành cơ sở của một trật tự kinh tế mới. Người Boers cũng sợ sự hiện diện đơn thuần của những người uitlanders vì họ lầm tưởng họ là người định cư Anh. Những người uitlanders, tuy nhiên, đến chỉ để giàu nhanh, và chỉ những kẻ không thành công hoặc những kẻ, như người Do Thái, không có quê hương để quay về mới ở lại. Không nhóm nào quan tâm nhiều đến việc thiết lập một cộng đồng theo mô hình của các nước Âu châu, như người định cư Anh đã làm ở Australia, Canada, và New Zealand. Chính Barnato đã vui vẻ khám phá ra rằng 'Chính phủ Transvaal không giống bất kỳ chính phủ nào trên thế giới. Nó thực sự không phải là một chính phủ, mà là một công ty vô hạn của hai mươi ngàn cổ đông.'\n²² Với việc khởi động chính sách nầy, Rhodes đã đưa vào yếu tố mạnh nhất trong việc an ủi cuối cùng của người Boers; sự bỏ bê mọi doanh nghiệp công nghiệp thực sự là sự bảo chứng vững chắc nhất để tránh phát triển tư bản chủ nghĩa bình thường và do đó chống lại một kết thúc bình thường của xã hội chủng tộc. Người Boers mất vài chục năm để hiểu rằng đế quốc chủ nghĩa là *\n²³ Tương tự, đó có thể là một chuỗi hiểu lầm dẫn đến chiến tranh Anh-Boers, mà người Boers sai lầm tin là 'đỉnh cao của cuộc tìm kiếm kéo dài của Chính phủ Anh về một Nam Phi thống nhất,' trong khi thực tế nó được thúc đẩy chủ yếu bởi lợi ích đầu tư.\n²⁴ Emden, op. cit. 60 'Nam Phi tập trung hầu như toàn bộ năng lượng công nghiệp thời bình vào sản xuất vàng. Người đầu tư trung bình bỏ tiền vào vàng vì nó mang lại lợi nhuận nhanh nhất và lớn nhất. Nhưng Nam Phi cũng có những mỏ sắt, đồng, amiăng, mangan, thiếc, chì, bạch kim, chrome, mica và than chì lớn. Những mỏ này, cùng với mỏ than và một vài nhà máy sản xuất hàng tiêu dùng, được gọi là các ngành 'phụ'. Sự quan tâm của công chúng đầu tư đến chúng là hạn hẹp. Và sự phát triển của các ngành phụ này bị ngăn cản bởi các công ty khai thác vàng và ở mức độ lớn bởi chính phủ' (James, op. cit., tr. 333). TRANG_MỚI 20\n²⁵ Nhưng những người Do Thái này có thứ gì hơn để đưa ra chỉ là quyền lực kinh tế; chính nhờ họ Cecil Rhodes, cũng là một người mới đến và phiêu lưu không kém, cuối cùng được chấp nhận bởi ngành ngân hàng uy tín của Anh mà những nhà tài chính Do Thái sau tất cả có mối quan hệ tốt hơn bất kỳ ai khác.*"
+    },
+    {
+      "en_id": "V1-CH-P085",
+      "en_page": 223,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P086",
+      "en_page": 223,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P087",
+      "en_page": 224,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P088",
+      "en_page": 224,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P089",
+      "en_page": 224,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P090",
+      "en_page": 224,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P091",
+      "en_page": 224,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P092",
+      "en_page": 224,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P093",
+      "en_page": 225,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P094",
+      "en_page": 225,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P095",
+      "en_page": 225,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P096",
+      "en_page": 225,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P097",
+      "en_page": 226,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P098",
+      "en_page": 226,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P099",
+      "en_page": 226,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P100",
+      "en_page": 226,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P101",
+      "en_page": 227,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P102",
+      "en_page": 227,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P103",
+      "en_page": 227,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P104",
+      "en_page": 228,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P105",
+      "en_page": 228,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P106",
+      "en_page": 228,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P107",
+      "en_page": 228,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P108",
+      "en_page": 228,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P109",
+      "en_page": 228,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P110",
+      "en_page": 229,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P111",
+      "en_page": 229,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P112",
+      "en_page": 229,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P113",
+      "en_page": 230,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P114",
+      "en_page": 230,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P115",
+      "en_page": 230,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P116",
+      "en_page": 230,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P117",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P118",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P119",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P120",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P121",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P122",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P123",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P124",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P125",
+      "en_page": 231,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P126",
+      "en_page": 232,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P127",
+      "en_page": 232,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P128",
+      "en_page": 232,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P129",
+      "en_page": 232,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P130",
+      "en_page": 232,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P131",
+      "en_page": 232,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P132",
+      "en_page": 233,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P133",
+      "en_page": 233,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P134",
+      "en_page": 233,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P135",
+      "en_page": 233,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P136",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P137",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P138",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P139",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P140",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P141",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P142",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P143",
+      "en_page": 234,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P144",
+      "en_page": 235,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P145",
+      "en_page": 235,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P146",
+      "en_page": 235,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P147",
+      "en_page": 235,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P148",
+      "en_page": 236,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P149",
+      "en_page": 236,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P150",
+      "en_page": 236,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P151",
+      "en_page": 236,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P152",
+      "en_page": 236,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P153",
+      "en_page": 237,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P154",
+      "en_page": 237,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P155",
+      "en_page": 237,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P156",
+      "en_page": 238,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P157",
+      "en_page": 238,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P158",
+      "en_page": 238,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P159",
+      "en_page": 238,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P160",
+      "en_page": 239,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P161",
+      "en_page": 239,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P162",
+      "en_page": 239,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P163",
+      "en_page": 239,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P164",
+      "en_page": 239,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P165",
+      "en_page": 239,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P166",
+      "en_page": 240,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P167",
+      "en_page": 240,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P168",
+      "en_page": 240,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P169",
+      "en_page": 240,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P170",
+      "en_page": 241,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P171",
+      "en_page": 241,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P172",
+      "en_page": 241,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P173",
+      "en_page": 242,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P174",
+      "en_page": 242,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    },
+    {
+      "en_id": "V1-CH-P175",
+      "en_page": 242,
+      "vi_id": null,
+      "vi_page": null,
+      "type": "gap_en",
+      "vi_text": "[MISSING - NO VIETNAMESE MATCH]"
+    }
+  ]
+}
