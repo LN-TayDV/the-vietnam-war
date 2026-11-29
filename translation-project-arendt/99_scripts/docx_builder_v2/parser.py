@@ -41,7 +41,23 @@ from .headers import strip_running_headers
 
 SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 
-PARA_HDR = re.compile(r"(?m)^\[(V1\w*C\d+-P\d{3})\] \(trang (\d+)\)\s*$")
+def roman_to_int(s: str) -> int:
+    """Convert Roman numeral to integer (case-insensitive)."""
+    s = s.lower().strip()
+    roman_map = {'i': 1, 'v': 5, 'x': 10, 'l': 50, 'c': 100, 'd': 500, 'm': 1000}
+    total = 0
+    prev = 0
+    for ch in reversed(s):
+        val = roman_map.get(ch, 0)
+        if val < prev:
+            total -= val
+        else:
+            total += val
+            prev = val
+    return total if total > 0 else 1  # fallback to 1
+
+
+PARA_HDR = re.compile(r"(?m)^\[(V1\w+-P\d{3})\] \(trang ([ivxlcdm\d]+)\)\s*$", re.IGNORECASE)
 SECTION_RE = re.compile(r"^(I|II|III|IV|V|VI)$")
 ARABIC_SECTION_RE = re.compile(r"^(\d{1,3})\s*:?\s*$")
 # ALL-CAPS section title: short (<=60 chars), but EXCLUDE running headers
@@ -249,7 +265,8 @@ def parse_body_blocks(body_part: str) -> list:
     blocks = []
     for j, m in enumerate(matches):
         pid = m.group(1)
-        page = int(m.group(2))
+        page_str = m.group(2)
+        page = roman_to_int(page_str) if not page_str.isdigit() else int(page_str)
         start = m.end()
         end = matches[j + 1].start() if j + 1 < len(matches) else len(body_part)
         text = body_part[start:end]
