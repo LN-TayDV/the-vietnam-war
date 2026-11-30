@@ -585,6 +585,13 @@ def parse(text: str, chapter_label: str = "", vi_title: str = "") -> DocumentMod
                 body_text = " ".join(body_lines)
                 body_text = re.sub(r"\s+", " ", body_text).strip()
                 if body_text:
+                    # Ensure paragraph starts with capital letter (VNCH formatting rule)
+                    # Find first alphabetic character and capitalize it
+                    for idx, ch in enumerate(body_text):
+                        if ch.isalpha():
+                            if ch.islower():
+                                body_text = body_text[:idx] + ch.upper() + body_text[idx+1:]
+                            break
                     # Check for special block types
                     special = detect_special_block(body_text)
                     if special is None and is_block_quote(body_text):
@@ -597,7 +604,7 @@ def parse(text: str, chapter_label: str = "", vi_title: str = "") -> DocumentMod
                         metadata={"para_id": pid, "page": page},
                     )
                     model.nodes.append(node)
-                    first_body_seen = True
+                first_body_seen = True
 
     # Post-process: Validate heading hierarchy
     validate_heading_hierarchy(model)
